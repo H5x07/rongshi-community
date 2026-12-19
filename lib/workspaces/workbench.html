@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <!-- Adapted from haoo-7/annual-playlist-workbench src/workbench.html @ abd708769a34df976b516c02f0694d251accd551 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://haoo-7.github.io/annual-playlist-workbench/demo/assets/; connect-src 'none'; form-action 'none'; base-uri https://haoo-7.github.io">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: https://haoo-7.github.io/annual-playlist-workbench/demo/assets/; connect-src 'none'; form-action 'none'; base-uri https://haoo-7.github.io">
 <base href="https://haoo-7.github.io/annual-playlist-workbench/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="workbench-token" content="__WORKBENCH_TOKEN__">
@@ -228,6 +228,7 @@ body.modal-open{overflow:hidden}
 .filters{flex-wrap:wrap;min-width:0}
 .toolbar{flex-wrap:wrap}
 .inspector p{font-size:13px;line-height:1.7;color:#c3c0cf}
+.inspector .preview-button{margin:10px 0 4px;border:1px solid var(--line);border-radius:14px}
 </style>
 <div class="shell">
   <header class="topbar">
@@ -323,7 +324,11 @@ function renderOrders(){
   $("resultCount").textContent=`显示 ${visible.length} 张歌单`
   grid.innerHTML=visible.map(order=>{
     const first=order.tracks[0]
+    const media=order.preview?.src
+      ?`<button class="preview-button" type="button" data-preview="${esc(order.id)}" data-file-id="${esc(order.preview.id)}" aria-label="预览 ${esc(order.brand)} 成图"><img src="${esc(order.preview.src)}" alt="${esc(order.brand)} 预览图" loading="lazy"><span class="preview-hint">${ICON.eye}放大预览</span></button>`
+      :`<div class="preview-empty">${order.images?"成图加载中…":"暂无成图预览"}</div>`
     return `<article class="order-card ${order.id===state.selectedId?"is-active":""}" data-order="${esc(order.id)}">
+      ${media}
       <div class="card-body">
         <div class="card-top"><div><p class="eyebrow">#${esc(order.orderNumber)} · ${esc(order.version)}</p>
           <h3>${esc(order.brand)}</h3></div><span class="status-quiet">${esc(order.status)}</span></div>
@@ -351,14 +356,17 @@ function renderInspector(){
   }
   inspector.hidden=false
   const tracks=order.tracks.length?`<details class="tracks"><summary>曲目 · ${order.count} 首</summary><ol class="track-list" tabindex="0" aria-label="曲目列表">${order.tracks.map(track=>`<li><span class="track-no">${String(track.index).padStart(2,"0")}</span><span class="track-copy"><span class="track-name">${esc(track.title)}</span><span class="track-artist">${esc(track.artist)}</span></span></li>`).join("")}</ol></details>`:""
+  const cover=order.preview?.src
+    ?`<button class="preview-button" type="button" data-panel="preview" data-file-id="${esc(order.preview.id)}" aria-label="预览 ${esc(order.brand)} 成图"><img src="${esc(order.preview.src)}" alt="${esc(order.brand)} 预览图"><span class="preview-hint">${ICON.eye}放大预览</span></button>`:""
   inspector.innerHTML=`<div class="inspect-top"><div><p class="eyebrow">当前歌单</p><h2>${esc(order.brand)}</h2></div>
     <span class="chip">${esc(order.version)}</span></div>
+    ${cover}
     <p>#${esc(order.orderNumber)} · ${esc(order.year)} · ${esc(order.layout_label)} · ${esc(order.status)}<br>作者 ${esc(order.author)} · 客户 ${esc(order.customer||"未填写")}<br>${esc(order.notes)}</p>
     <div class="progress">${order.steps.map(s=>`<div class="step ${s.done?"done":""}"><span class="step-dot">✓</span>${esc(s.label)}</div>`).join("")}</div>
-    <p>${order.files} 份素材 · 歌词 ${order.lyrics} · 曲目备注 ${order.remarks}</p>
+    <p>${order.files} 份素材 · 成图 ${order.images||0} · 歌词 ${order.lyrics} · 曲目备注 ${order.remarks}</p>
     <div class="card-actions"><button class="btn ghost" data-panel="metadata">订单信息</button>
     <button class="btn primary" data-panel="files">文件管理 / 上传素材</button>
-    ${order.files?'<button class="btn" data-panel="preview">预览</button>':""}
+    ${order.files?`<button class="btn" data-panel="preview"${order.preview?.id?` data-file-id="${esc(order.preview.id)}"`:""}>预览</button>`:""}
     <button class="btn" data-panel="delivery">${order.status_kind==="packed"?"下载 ZIP":order.status_kind==="approved"?"生成 ZIP":"确认校样"}</button></div>
     ${tracks||"<p>还没有曲目</p>"}`
   const list=inspector.querySelector("details")
@@ -381,8 +389,11 @@ function revealInspector(){
   inspector.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"})
 }
 inspector.addEventListener("click",event=>{
-  const panel=event.target.closest("[data-panel]")?.dataset.panel
-  if(panel)parent.postMessage({panel,id:Number(state.selectedId)},"*")
+  const target=event.target.closest("[data-panel]")
+  if(!target)return
+  const msg={panel:target.dataset.panel,id:Number(state.selectedId)}
+  if(target.dataset.fileId)msg.fileId=target.dataset.fileId
+  parent.postMessage(msg,"*")
 })
 window.addEventListener("message",event=>{
   if(event.source!==parent||!event.data?.dashboard)return
@@ -397,6 +408,14 @@ window.addEventListener("message",event=>{
   render()
 })
 grid.addEventListener("click",event=>{
+  const preview=event.target.closest("[data-preview]")
+  if(preview){
+    selectOrder(preview.dataset.preview)
+    const msg={panel:"preview",id:Number(preview.dataset.preview)}
+    if(preview.dataset.fileId)msg.fileId=preview.dataset.fileId
+    parent.postMessage(msg,"*")
+    return
+  }
   const edit=event.target.closest("[data-edit]")
   if(edit){
     selectOrder(edit.dataset.edit)

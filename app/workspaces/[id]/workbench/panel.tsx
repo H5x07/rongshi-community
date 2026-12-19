@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { kinds, layouts, stages, limit } from "../../../../lib/workspaces/options";
-import type { Room } from "../../../../lib/workspaces/workbench";
+import { sortAssets, type Asset, type Room } from "../../../../lib/workspaces/workbench";
 import s from "./panel.module.css";
 
 type List = Room["playlists"][number];
@@ -18,16 +18,16 @@ function endpoint(list: List, params: Record<string, string>) {
   });
 }
 
-function Lightbox({ list, start, close }: { list: List; start: number; close: () => void }) {
+function Lightbox({ list, files, start, close }: { list: List; files: Asset[]; start: number; close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [index, select] = useState(start);
   const [text, show] = useState("");
   const [error, fail] = useState(false);
-  const file = list.assets[index];
+  const file = files[index];
   const src = endpoint(list, { fileId: file.id, preview: "1" });
   const move = (delta: number) => {
     show(""); fail(false);
-    select((index + delta + list.assets.length) % list.assets.length);
+    select((index + delta + files.length) % files.length);
   };
   useEffect(() => { dialog.current?.showModal(); }, []);
   useEffect(() => {
@@ -45,7 +45,8 @@ function Lightbox({ list, start, close }: { list: List; start: number; close: ()
       if (e.key === "ArrowRight") move(1);
       if (e.key === "ArrowLeft") move(-1);
     }}>
-    <div className={s.row}><strong>{file.name} · {index + 1}/{list.assets.length}</strong>
+    <div className={s.row}><strong>{file.name} · {index + 1}/{files.length}</strong>
+      <span className={s.badge}>{kinds[file.kind as keyof typeof kinds] ?? file.kind}</span>
       <button onClick={() => dialog.current?.close()}>关闭预览</button></div>
     {error ? <p role="alert">预览已失效，请刷新工作台</p> : file.mime === "text/plain" ?
       <pre>{text}</pre> : <img key={src} src={src} alt={file.name} onError={() => fail(true)}/>}
@@ -55,8 +56,8 @@ function Lightbox({ list, start, close }: { list: List; start: number; close: ()
   </dialog>;
 }
 
-export default function Panel({ list, owner, initial, close, update }: {
-  list: List; owner: boolean; initial: Tab; close: () => void; update: (room: Room) => void;
+export default function Panel({ list, owner, initial, initialFileId, close, update }: {
+  list: List; owner: boolean; initial: Tab; initialFileId?: string; close: () => void; update: (room: Room) => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [tab, switchTab] = useState(initial === "preview" ? "files" : initial);
@@ -64,10 +65,14 @@ export default function Panel({ list, owner, initial, close, update }: {
   const [busy, wait] = useState(false);
   const [message, report] = useState("");
   const { fields, assets, approval, packaged, version, hash, tracks } = list;
+  const ordered = sortAssets(assets);
   useEffect(() => {
     dialog.current?.showModal();
-    if (initial === "preview") view(0);
-  }, [initial]);
+    if (initial === "preview" && ordered.length) {
+      const target = initialFileId ? ordered.findIndex(f => f.id === initialFileId) : 0;
+      view(target >= 0 ? target : 0);
+    }
+  }, [initial, initialFileId]);
   const pending = useRef(false);
   async function send(action: string, data: Record<string, unknown> = {}, file?: File): Promise<boolean> {
     if (pending.current) return false;
@@ -131,18 +136,25 @@ export default function Panel({ list, owner, initial, close, update }: {
           <button className={s.primary}>上传素材</button>
         </form>}
         {(tab === "files" || tab === "delivery") && <>
-          <h3>校样文件 · {assets.length}</h3>
-          {assets.map((f,i) => <section key={f.id}>
-            <strong>{f.name}</strong>
-            <p>{kinds[f.kind as keyof typeof kinds]} · {tracks.find(t => t.id === f.trackId)?.title || "整张歌单"} · {f.size} B</p>
-            <small>SHA-256 {f.hash}</small>
-            <div className={s.row}>
-              <button onClick={() => view(i)}>预览</button>
-              <a href={endpoint(list, { fileId: f.id, preview: "1" })} target="_blank" rel="noreferrer">打开</a>
-              <a href={endpoint(list, { fileId: f.id })} download>下载</a>
-              {tab === "files" && <button onClick={() => send("deleteFile", { fileId: f.id })}>删除</button>}
-            </div>
-          </section>)}
+          <h3>校样文件 · {ordered.length}</h3>
+          {Object.entries(kinds).map(([kind, label]) => {
+            const items = ordered.map((f, i) => ({ f, i })).filter(({ f }) => f.kind === kind);
+            if (!items.length) return null;
+            return <div key={kind} className={s.group}>
+              <h4 className={s.groupTitle}>{label} · {items.length}</h4>
+              {items.map(({ f, i }) => <section key={f.id}>
+                <strong>{f.name}</strong>
+                <p>{label} · {tracks.find(t => t.id === f.trackId)?.title || "整张歌单"} · {f.size} B</p>
+                <small>SHA-256 {f.hash}</small>
+                <div className={s.row}>
+                  <button onClick={() => view(i)}>预览</button>
+                  <a href={endpoint(list, { fileId: f.id, preview: "1" })} target="_blank" rel="noreferrer">打开</a>
+                  <a href={endpoint(list, { fileId: f.id })} download>下载</a>
+                  {tab === "files" && <button onClick={() => send("deleteFile", { fileId: f.id })}>删除</button>}
+                </div>
+              </section>)}
+            </div>;
+          })}
         </>}
         {tab === "delivery" && <>
           <p>v{version} · {layouts[fields.layout]} · {tracks.length} 首<br/>校样 SHA-256：{hash}</p>
@@ -160,6 +172,6 @@ export default function Panel({ list, owner, initial, close, update }: {
         </>}
       </fieldset>
     </dialog>
-    {preview !== null && <Lightbox list={list} start={preview} close={() => view(null)}/>}
+    {preview !== null && ordered[preview] && <Lightbox list={list} files={ordered} start={preview} close={() => view(null)}/>}
   </>;
 }
