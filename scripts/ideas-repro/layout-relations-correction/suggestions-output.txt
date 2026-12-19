@@ -1,0 +1,1 @@
+PASS correction removes duplicate frontend content gate; ghost-only preview, accepted parent/label and missing-parent protection retained (server document gate remains)

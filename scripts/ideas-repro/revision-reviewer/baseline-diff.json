@@ -1,0 +1,37 @@
+[
+  {
+    "path": "app/ideas/ferment/placement.ts",
+    "status": "changed",
+    "sha256": "8a9f409364b9b356af85a5bb21bb898a62ed3cb7b87545778f3dc463dbb07c8c"
+  },
+  {
+    "path": "lib/ai-actions.ts",
+    "status": "changed",
+    "sha256": "28578b741893907d35feca277b4577e3541acb906b76673325897f740193a32e"
+  },
+  {
+    "path": "lib/ideas.ts",
+    "status": "changed",
+    "sha256": "082a5b030c9eb3cb68df9a3c12450369adb6097b20dbbf0572b51ff001d94476"
+  },
+  {
+    "path": "scripts/ideas-repro/revision-ui.ts",
+    "status": "changed",
+    "sha256": "f7a22e5411d1a061ed395d229a56f6123f72fe842d80d090e7bc67e0cd0710e1"
+  },
+  {
+    "path": "scripts/verify-ai-actions.ts",
+    "status": "changed",
+    "sha256": "97e8cd270bc1018c2fd9e550ce9703f7a8fed593827cf9e1728979e82f626116"
+  },
+  {
+    "path": "scripts/verify-ideas.ts",
+    "status": "changed",
+    "sha256": "884367a901e1bbdb40f47bfb2a71a86f4473a4d706752e9c275b7e01028799a8"
+  },
+  {
+    "path": "tsconfig.tsbuildinfo",
+    "status": "changed",
+    "sha256": "57793a58366242e6316948db66ad08bf0a2edc895a1a8ca3c978572f7c4d7c72"
+  }
+]

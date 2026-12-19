@@ -1,0 +1,4 @@
+PASS server malicious cross-mode outputs + stale frontend acceptance
+PASS Chromium visible AI layout / real POST / centered theme / cancel / apply / undo
+PASS Chromium complete/judge requests and API boundaries; delete only after explicit accept
+PASS restored brainstorm preview/batch ignore; expansion preview/accept/AI undo; Phase4 generated document groups present

@@ -1,0 +1,3355 @@
+{
+  "result": "FAIL",
+  "scenarios": [
+    {
+      "name": "a normal long and fast",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "2",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "2",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "2",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "normal",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "2",
+              "visibility": "visible",
+              "rect": {
+                "x": 708,
+                "y": 704.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 704.046875,
+                "right": 928,
+                "bottom": 796.625,
+                "left": 708
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "2",
+              "x": 92,
+              "y": 55,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "2",
+              "position": {
+                "x": 92,
+                "y": 55
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "long",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "2",
+              "visibility": "visible",
+              "rect": {
+                "x": 476,
+                "y": 898.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 898.046875,
+                "right": 696,
+                "bottom": 990.625,
+                "left": 476
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "2",
+              "x": -140,
+              "y": 249,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "2",
+              "position": {
+                "x": -140,
+                "y": 249
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "fast",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "2",
+              "visibility": "visible",
+              "rect": {
+                "x": 476,
+                "y": 898.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 898.046875,
+                "right": 696,
+                "bottom": 990.625,
+                "left": 476
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "2",
+              "x": -140,
+              "y": 249,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "2",
+              "position": {
+                "x": -140,
+                "y": 249
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "b zoomed",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "3",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 660.546875,
+                "width": 220,
+                "height": 70.1875,
+                "top": 660.546875,
+                "right": 836,
+                "bottom": 730.734375,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "3",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 345px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 345,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "3",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "zoom out",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "3",
+              "visibility": "visible",
+              "rect": {
+                "x": 678.1197509765625,
+                "y": 680.00341796875,
+                "width": 95.760498046875,
+                "height": 30.5509033203125,
+                "top": 680.00341796875,
+                "right": 773.8802490234375,
+                "bottom": 710.5543212890625,
+                "left": 678.1197509765625
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "3",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(406.12px, 364.457px) scale(0.435275)",
+          "viewport": {
+            "x": 406.11971901871317,
+            "y": 364.4565313119691,
+            "zoom": 0.43527528164806206
+          },
+          "internal": [
+            {
+              "id": "3",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "drag at zoom != 1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "3",
+              "visibility": "visible",
+              "rect": {
+                "x": 843.1197509765625,
+                "y": 772.00341796875,
+                "width": 95.760498046875,
+                "height": 30.5509033203125,
+                "top": 772.00341796875,
+                "right": 938.8802490234375,
+                "bottom": 802.5543212890625,
+                "left": 843.1197509765625
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "3",
+              "x": 379.0704571490216,
+              "y": 211.36049731945442,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(406.12px, 364.457px) scale(0.435275)",
+          "viewport": {
+            "x": 406.11971901871317,
+            "y": 364.4565313119691,
+            "zoom": 0.43527528164806206
+          },
+          "internal": [
+            {
+              "id": "3",
+              "position": {
+                "x": 379.0704571490216,
+                "y": 211.36049731945442
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "c editing blur race",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "4",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "4",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "4",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "drag without submit",
+          "graph": 2,
+          "rendered": 2,
+          "visible": 2,
+          "dom": [
+            {
+              "id": "4",
+              "visibility": "visible",
+              "rect": {
+                "x": 598,
+                "y": 667.59375,
+                "width": 220,
+                "height": 92.578125,
+                "top": 667.59375,
+                "right": 818,
+                "bottom": 760.171875,
+                "left": 598
+              }
+            },
+            {
+              "id": "-1",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 635.546875,
+                "width": 220,
+                "height": 68.1875,
+                "top": 635.546875,
+                "right": 836,
+                "bottom": 703.734375,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "4",
+              "x": 92,
+              "y": 55,
+              "finite": true,
+              "collapsed": false
+            },
+            {
+              "id": "-1",
+              "x": 110,
+              "y": 22.953125,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(234px, 297.047px) scale(1)",
+          "viewport": {
+            "x": 234,
+            "y": 297.046875,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "4",
+              "position": {
+                "x": 92,
+                "y": 55
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-1",
+              "position": {
+                "x": 110,
+                "y": 22.953125
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "d release outside canvas",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "6",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "6",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "6",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "outside while held",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 0,
+          "dom": [
+            {
+              "id": "6",
+              "visibility": "visible",
+              "rect": {
+                "x": 1342,
+                "y": 94.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 94.046875,
+                "right": 1562,
+                "bottom": 186.625,
+                "left": 1342
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "6",
+              "x": 1204.5,
+              "y": -1163.525390625,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": true,
+          "transform": "translate(-134.5px, 942.025px) scale(1)",
+          "viewport": {
+            "x": -134.5,
+            "y": 942.025390625,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "6",
+              "position": {
+                "x": 1204.5,
+                "y": -1163.525390625
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "outside release",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "6",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 645.546875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 645.546875,
+                "right": 836,
+                "bottom": 738.125,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "6",
+              "x": 1219.5,
+              "y": -1178.525390625,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(-875.5px, 1508.53px) scale(1)",
+          "viewport": {
+            "x": -875.5,
+            "y": 1508.525390625,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "6",
+              "position": {
+                "x": 1219.5,
+                "y": -1178.525390625
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "e immediate save then drag",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "7",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "7",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "7",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "immediate save",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "7",
+              "visibility": "visible",
+              "rect": {
+                "x": 708,
+                "y": 704.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 704.046875,
+                "right": 928,
+                "bottom": 796.625,
+                "left": 708
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "7",
+              "x": 92,
+              "y": 55,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "7",
+              "position": {
+                "x": 92,
+                "y": 55
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "next drag",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "7",
+              "visibility": "visible",
+              "rect": {
+                "x": 635,
+                "y": 741.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 741.046875,
+                "right": 855,
+                "bottom": 833.625,
+                "left": 635
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "7",
+              "x": 19,
+              "y": 92,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "7",
+              "position": {
+                "x": 19,
+                "y": 92
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "f undo then drag",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "8",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "8",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "8",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "Ctrl+Z",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "8",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 608.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 608.046875,
+                "right": 836,
+                "bottom": 700.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "8",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "8",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "next drag",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 0,
+          "dom": [
+            {
+              "id": "8",
+              "visibility": "hidden",
+              "rect": {
+                "x": 543,
+                "y": 645.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 645.046875,
+                "right": 763,
+                "bottom": 737.625,
+                "left": 543
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "8",
+              "x": -73,
+              "y": 37,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "8",
+              "position": {
+                "x": -73,
+                "y": 37
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "g selection rectangle group drag",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "9",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "9",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "9",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "rectangle selection",
+          "graph": 2,
+          "rendered": 2,
+          "visible": 2,
+          "dom": [
+            {
+              "id": "9",
+              "visibility": "visible",
+              "rect": {
+                "x": 328.5,
+                "y": 467.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 467.046875,
+                "right": 548.5,
+                "bottom": 559.625,
+                "left": 328.5
+              }
+            },
+            {
+              "id": "-1",
+              "visibility": "visible",
+              "rect": {
+                "x": 608.5,
+                "y": 587.046875,
+                "width": 220,
+                "height": 68.1875,
+                "top": 587.046875,
+                "right": 828.5,
+                "bottom": 655.234375,
+                "left": 608.5
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "9",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            },
+            {
+              "id": "-1",
+              "x": 280,
+              "y": 120,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(56.5px, 192.5px) scale(1)",
+          "viewport": {
+            "x": 56.5,
+            "y": 192.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "9",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-1",
+              "position": {
+                "x": 280,
+                "y": 120
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "group drag",
+          "graph": 2,
+          "rendered": 2,
+          "visible": 2,
+          "dom": [
+            {
+              "id": "9",
+              "visibility": "visible",
+              "rect": {
+                "x": 438.5,
+                "y": 522.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 522.046875,
+                "right": 658.5,
+                "bottom": 614.625,
+                "left": 438.5
+              }
+            },
+            {
+              "id": "-1",
+              "visibility": "visible",
+              "rect": {
+                "x": 718.5,
+                "y": 642.046875,
+                "width": 220,
+                "height": 68.1875,
+                "top": 642.046875,
+                "right": 938.5,
+                "bottom": 710.234375,
+                "left": 718.5
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "9",
+              "x": 110,
+              "y": 55,
+              "finite": true,
+              "collapsed": false
+            },
+            {
+              "id": "-1",
+              "x": 390,
+              "y": 175,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(56.5px, 192.5px) scale(1)",
+          "viewport": {
+            "x": 56.5,
+            "y": 192.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "9",
+              "position": {
+                "x": 110,
+                "y": 55
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-1",
+              "position": {
+                "x": 390,
+                "y": 175
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "h collapsed branch child",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "11",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "11",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "11",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "collapse",
+          "graph": 3,
+          "rendered": 2,
+          "visible": 2,
+          "dom": [
+            {
+              "id": "11",
+              "visibility": "visible",
+              "rect": {
+                "x": 317,
+                "y": 493.0443115234375,
+                "width": 230.71795654296875,
+                "height": 97.08837890625,
+                "top": 493.0443115234375,
+                "right": 547.7179565429688,
+                "bottom": 590.1326904296875,
+                "left": 317
+              }
+            },
+            {
+              "id": "-1",
+              "visibility": "visible",
+              "rect": {
+                "x": 610.6409912109375,
+                "y": 618.8905029296875,
+                "width": 230.718017578125,
+                "height": 71.5093994140625,
+                "top": 618.8905029296875,
+                "right": 841.3590087890625,
+                "bottom": 690.39990234375,
+                "left": 610.6409912109375
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "11",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": true
+            },
+            {
+              "id": "-1",
+              "x": 280,
+              "y": 120,
+              "finite": true,
+              "collapsed": false
+            },
+            {
+              "id": "-3",
+              "x": 560,
+              "y": 240,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(45px, 218.497px) scale(1.04872)",
+          "viewport": {
+            "x": 45,
+            "y": 218.49743589743588,
+            "zoom": 1.0487179487179488
+          },
+          "internal": [
+            {
+              "id": "11",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-1",
+              "position": {
+                "x": 280,
+                "y": 120
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-3",
+              "position": {
+                "x": 560,
+                "y": 240
+              },
+              "hidden": true,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "visible child drag",
+          "graph": 3,
+          "rendered": 2,
+          "visible": 0,
+          "dom": [
+            {
+              "id": "11",
+              "visibility": "hidden",
+              "rect": {
+                "x": 317,
+                "y": 493.0443115234375,
+                "width": 230.71795654296875,
+                "height": 97.08837890625,
+                "top": 493.0443115234375,
+                "right": 547.7179565429688,
+                "bottom": 590.1326904296875,
+                "left": 317
+              }
+            },
+            {
+              "id": "-1",
+              "visibility": "hidden",
+              "rect": {
+                "x": 683.6409912109375,
+                "y": 654.8904418945312,
+                "width": 230.71795654296875,
+                "height": 71.50946044921875,
+                "top": 654.8904418945312,
+                "right": 914.3589477539062,
+                "bottom": 726.39990234375,
+                "left": 683.6409912109375
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "11",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": true
+            },
+            {
+              "id": "-1",
+              "x": 349.60880195599026,
+              "y": 154.3276283618582,
+              "finite": true,
+              "collapsed": false
+            },
+            {
+              "id": "-3",
+              "x": 560,
+              "y": 240,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(45px, 218.497px) scale(1.04872)",
+          "viewport": {
+            "x": 45,
+            "y": 218.49743589743588,
+            "zoom": 1.0487179487179488
+          },
+          "internal": [
+            {
+              "id": "11",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-1",
+              "position": {
+                "x": 349.60880195599026,
+                "y": 154.3276283618582
+              },
+              "hidden": false,
+              "dragging": false
+            },
+            {
+              "id": "-3",
+              "position": {
+                "x": 560,
+                "y": 240
+              },
+              "hidden": true,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "i sidebar resize while dragging",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "14",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "14",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "14",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "held",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "14",
+              "visibility": "visible",
+              "rect": {
+                "x": 690,
+                "y": 686.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 686.046875,
+                "right": 910,
+                "bottom": 778.625,
+                "left": 690
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "14",
+              "x": 74,
+              "y": 37,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": true,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "14",
+              "position": {
+                "x": 74,
+                "y": 37
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "sidebar changed while held",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "14",
+              "visibility": "visible",
+              "rect": {
+                "x": 690,
+                "y": 686.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 686.046875,
+                "right": 910,
+                "bottom": 778.625,
+                "left": 690
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "14",
+              "x": 74,
+              "y": 37,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": true,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "14",
+              "position": {
+                "x": 74,
+                "y": 37
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "release after resize",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "14",
+              "visibility": "visible",
+              "rect": {
+                "x": 690,
+                "y": 686.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 686.046875,
+                "right": 910,
+                "bottom": 778.625,
+                "left": 690
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "14",
+              "x": 74,
+              "y": 37,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "14",
+              "position": {
+                "x": 74,
+                "y": 37
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "window blur interruption",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "15",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "15",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "15",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "window blur",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "15",
+              "visibility": "visible",
+              "rect": {
+                "x": 708,
+                "y": 704.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 704.046875,
+                "right": 928,
+                "bottom": 796.625,
+                "left": 708
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "15",
+              "x": 92,
+              "y": 55,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": true,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "15",
+              "position": {
+                "x": 92,
+                "y": 55
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "release after blur",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "15",
+              "visibility": "visible",
+              "rect": {
+                "x": 708,
+                "y": 704.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 704.046875,
+                "right": 928,
+                "bottom": 796.625,
+                "left": 708
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "15",
+              "x": 92,
+              "y": 55,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "15",
+              "position": {
+                "x": 92,
+                "y": 55
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "30 drag + save rounds",
+      "steps": [
+        {
+          "name": "initial",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 616,
+                "y": 649.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 649.046875,
+                "right": 836,
+                "bottom": 741.625,
+                "left": 616
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 0,
+              "y": 0,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 0,
+                "y": 0
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 1 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 667,
+                "y": 677.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 677.046875,
+                "right": 887,
+                "bottom": 769.625,
+                "left": 667
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 51,
+              "y": 28,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 51,
+                "y": 28
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 2 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 617,
+                "y": 650.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 650.046875,
+                "right": 837,
+                "bottom": 742.625,
+                "left": 617
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 1,
+              "y": 1,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 1,
+                "y": 1
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 3 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 668,
+                "y": 678.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 678.046875,
+                "right": 888,
+                "bottom": 770.625,
+                "left": 668
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 52,
+              "y": 29,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 52,
+                "y": 29
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 4 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 618,
+                "y": 651.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 651.046875,
+                "right": 838,
+                "bottom": 743.625,
+                "left": 618
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 2,
+              "y": 2,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 2,
+                "y": 2
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 5 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 669,
+                "y": 679.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 679.046875,
+                "right": 889,
+                "bottom": 771.625,
+                "left": 669
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 53,
+              "y": 30,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 53,
+                "y": 30
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 6 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 619,
+                "y": 652.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 652.046875,
+                "right": 839,
+                "bottom": 744.625,
+                "left": 619
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 3,
+              "y": 3,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 3,
+                "y": 3
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 7 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 670,
+                "y": 680.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 680.046875,
+                "right": 890,
+                "bottom": 772.625,
+                "left": 670
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 54,
+              "y": 31,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 54,
+                "y": 31
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 8 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 620,
+                "y": 653.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 653.046875,
+                "right": 840,
+                "bottom": 745.625,
+                "left": 620
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 4,
+              "y": 4,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 4,
+                "y": 4
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 9 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 671,
+                "y": 681.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 681.046875,
+                "right": 891,
+                "bottom": 773.625,
+                "left": 671
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 55,
+              "y": 32,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 55,
+                "y": 32
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 10 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 621,
+                "y": 654.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 654.046875,
+                "right": 841,
+                "bottom": 746.625,
+                "left": 621
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 5,
+              "y": 5,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 5,
+                "y": 5
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 11 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 672,
+                "y": 682.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 682.046875,
+                "right": 892,
+                "bottom": 774.625,
+                "left": 672
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 56,
+              "y": 33,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 56,
+                "y": 33
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 12 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 622,
+                "y": 655.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 655.046875,
+                "right": 842,
+                "bottom": 747.625,
+                "left": 622
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 6,
+              "y": 6,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 6,
+                "y": 6
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 13 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 673,
+                "y": 683.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 683.046875,
+                "right": 893,
+                "bottom": 775.625,
+                "left": 673
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 57,
+              "y": 34,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 57,
+                "y": 34
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 14 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 623,
+                "y": 656.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 656.046875,
+                "right": 843,
+                "bottom": 748.625,
+                "left": 623
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 7,
+              "y": 7,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 7,
+                "y": 7
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 15 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 674,
+                "y": 684.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 684.046875,
+                "right": 894,
+                "bottom": 776.625,
+                "left": 674
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 58,
+              "y": 35,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 58,
+                "y": 35
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 16 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 624,
+                "y": 657.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 657.046875,
+                "right": 844,
+                "bottom": 749.625,
+                "left": 624
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 8,
+              "y": 8,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 8,
+                "y": 8
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 17 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 675,
+                "y": 685.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 685.046875,
+                "right": 895,
+                "bottom": 777.625,
+                "left": 675
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 59,
+              "y": 36,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 59,
+                "y": 36
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 18 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 625,
+                "y": 658.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 658.046875,
+                "right": 845,
+                "bottom": 750.625,
+                "left": 625
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 9,
+              "y": 9,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 9,
+                "y": 9
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 19 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 676,
+                "y": 686.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 686.046875,
+                "right": 896,
+                "bottom": 778.625,
+                "left": 676
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 60,
+              "y": 37,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 60,
+                "y": 37
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 20 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 626,
+                "y": 659.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 659.046875,
+                "right": 846,
+                "bottom": 751.625,
+                "left": 626
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 10,
+              "y": 10,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 10,
+                "y": 10
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 21 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 677,
+                "y": 687.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 687.046875,
+                "right": 897,
+                "bottom": 779.625,
+                "left": 677
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 61,
+              "y": 38,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 61,
+                "y": 38
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 22 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 627,
+                "y": 660.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 660.046875,
+                "right": 847,
+                "bottom": 752.625,
+                "left": 627
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 11,
+              "y": 11,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 11,
+                "y": 11
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 23 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 678,
+                "y": 688.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 688.046875,
+                "right": 898,
+                "bottom": 780.625,
+                "left": 678
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 62,
+              "y": 39,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 62,
+                "y": 39
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 24 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 628,
+                "y": 661.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 661.046875,
+                "right": 848,
+                "bottom": 753.625,
+                "left": 628
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 12,
+              "y": 12,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 12,
+                "y": 12
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 25 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 679,
+                "y": 689.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 689.046875,
+                "right": 899,
+                "bottom": 781.625,
+                "left": 679
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 63,
+              "y": 40,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 63,
+                "y": 40
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 26 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 629,
+                "y": 662.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 662.046875,
+                "right": 849,
+                "bottom": 754.625,
+                "left": 629
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 13,
+              "y": 13,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 13,
+                "y": 13
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 27 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 680,
+                "y": 690.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 690.046875,
+                "right": 900,
+                "bottom": 782.625,
+                "left": 680
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 64,
+              "y": 41,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 64,
+                "y": 41
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 28 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 630,
+                "y": 663.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 663.046875,
+                "right": 850,
+                "bottom": 755.625,
+                "left": 630
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 14,
+              "y": 14,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 14,
+                "y": 14
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 29 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 681,
+                "y": 691.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 691.046875,
+                "right": 901,
+                "bottom": 783.625,
+                "left": 681
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 65,
+              "y": 42,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 65,
+                "y": 42
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        },
+        {
+          "name": "round 30 GET=1",
+          "graph": 1,
+          "rendered": 1,
+          "visible": 1,
+          "dom": [
+            {
+              "id": "16",
+              "visibility": "visible",
+              "rect": {
+                "x": 631,
+                "y": 664.046875,
+                "width": 220,
+                "height": 92.578125,
+                "top": 664.046875,
+                "right": 851,
+                "bottom": 756.625,
+                "left": 631
+              }
+            }
+          ],
+          "positions": [
+            {
+              "id": "16",
+              "x": 15,
+              "y": 15,
+              "finite": true,
+              "collapsed": false
+            }
+          ],
+          "dragStart": false,
+          "transform": "translate(344px, 333.5px) scale(1)",
+          "viewport": {
+            "x": 344,
+            "y": 333.5,
+            "zoom": 1
+          },
+          "internal": [
+            {
+              "id": "16",
+              "position": {
+                "x": 15,
+                "y": 15
+              },
+              "hidden": false,
+              "dragging": false
+            }
+          ],
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [
+    {
+      "scenario": "f undo then drag",
+      "step": "next drag",
+      "reason": "blank canvas"
+    },
+    {
+      "scenario": "h collapsed branch child",
+      "step": "visible child drag",
+      "reason": "blank canvas"
+    }
+  ]
+}

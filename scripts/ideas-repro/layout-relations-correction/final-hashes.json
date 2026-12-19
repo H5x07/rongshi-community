@@ -1,0 +1,77 @@
+[
+  {
+    "path": "app/ideas/[id]/canvas.tsx",
+    "bytes": 72444,
+    "sha256": "C50329D890391808A4E720434B52B688F9EADFEC043C620BADF6F1879D582C5F"
+  },
+  {
+    "path": "app/ideas/suggestions.ts",
+    "bytes": 5436,
+    "sha256": "6D234772E376D36A883890EFF9ED1A050F54E497688906084134751FD96D351D"
+  },
+  {
+    "path": "docs/ideas-ai-layout-relations-report.md",
+    "bytes": 6593,
+    "sha256": "A31B1B8027427E9DB4863313572E9D9BF9A56E2DF1889D3F251BDEAE1C3834A0"
+  },
+  {
+    "path": "lib/ai-actions.ts",
+    "bytes": 26113,
+    "sha256": "DBC9B9084DFE1BBEA29C33F97C911DF438A0D3B95A9D04F186C1E109BE9789DC"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/baseline.json",
+    "bytes": 68490,
+    "sha256": "C7DEA5AE9EA84A5144B169E81D6A08D958426759BC42A5B094DA965DFC8C44AE"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/browser.png",
+    "bytes": 150149,
+    "sha256": "DD253495A6F6D987500FE08D0DEA9DC666FA958B3CE8152B0C5C6A66442629E0"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/changed-baseline-files.json",
+    "bytes": 838,
+    "sha256": "C170F96A9A0C9BA7B2813EB58B900E5072D966BA6086165DAAD040959F8181F7"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/new-files.json",
+    "bytes": 692,
+    "sha256": "E4ADBCD0ACADC53BE1BFD9CD2069F48D2F6C9A5C7FF7142C59FD8DA16A3B77DD"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/phase4-output.txt",
+    "bytes": 631,
+    "sha256": "E62E6D83E4EDE1F739F531DC58C28CA6D13B9AF29D3CC77E485A9DF39D87F90B"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/suggestions-output.txt",
+    "bytes": 170,
+    "sha256": "90BD8EAAB807FD31EFE4EF75BAE11B40C245AF705E253D676F68A9E21F0D2C26"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/test-output.txt",
+    "bytes": 372,
+    "sha256": "130EDFAC4BDFF2D6464118D93733E6423B4DA1265BDDF0D5C60E6A91BE5855BC"
+  },
+  {
+    "path": "scripts/ideas-repro/layout-relations-correction/verify.ts",
+    "bytes": 12041,
+    "sha256": "A59A1A1A37DBC44676B7AF8A6AFA39752F34E44C810C3F743E7FF4D62A0E40AA"
+  },
+  {
+    "path": "scripts/ideas-repro/phase3-browser.cjs",
+    "bytes": 12511,
+    "sha256": "E47BDAF96553F7407EBBC84A703F925AAD89913C9DA0F93DCC47E2EA5F366B97"
+  },
+  {
+    "path": "scripts/ideas-repro/phase3-suggestions.ts",
+    "bytes": 1257,
+    "sha256": "F85902ABE2F8E337F022BB2D9EB31912509E17BCF30D254478D9069F880AC616"
+  },
+  {
+    "path": "scripts/verify-ai-actions.ts",
+    "bytes": 30575,
+    "sha256": "4F03D10DB0B0C753BEB1A9AA6EEA6CC17AB81F32836D720C4C26D46DF766DEBF"
+  }
+]

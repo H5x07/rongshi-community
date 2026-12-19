@@ -1,0 +1,22 @@
+[
+  {
+    "name": "P0-2 blank drag preview/cancel/atomic save/offline retry",
+    "result": "FAIL",
+    "error": "page.waitForURL: Timeout 5000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+  },
+  {
+    "name": "P0-3 existing-node connection auto relation Enter/Escape",
+    "result": "FAIL",
+    "error": "page.goto: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:3113/ideas/new\", waiting until \"load\"\u001b[22m\n"
+  },
+  {
+    "name": "P0-4 handle ±10px hit zone",
+    "result": "FAIL",
+    "error": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('新节点内容') to be visible\u001b[22m\n"
+  },
+  {
+    "name": "P0-5 focus only changes visual weight",
+    "result": "FAIL",
+    "error": "locator.check: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('聚焦', { exact: true })\u001b[22m\n"
+  }
+]

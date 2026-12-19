@@ -1,0 +1,8 @@
+$ npm run verify:personal-todos
+
+> rongshi-community@0.1.0 verify:personal-todos
+> tsx scripts/verify-personal-todos.ts
+
+personal todo verification passed: ownership, title validation, completion/reopen, delete
+
+EXIT 0

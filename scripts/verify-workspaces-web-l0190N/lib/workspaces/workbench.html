@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<!-- Adapted from haoo-7/annual-playlist-workbench src/workbench.html @ abd708769a34df976b516c02f0694d251accd551 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://haoo-7.github.io/annual-playlist-workbench/demo/assets/; connect-src 'none'; form-action 'none'; base-uri https://haoo-7.github.io">
+<base href="https://haoo-7.github.io/annual-playlist-workbench/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="workbench-token" content="__WORKBENCH_TOKEN__">
+<title>年度歌单工作室 · 工作台</title>
+<style>
+:root{color-scheme:dark;--bg:#09090d;--surface:#121319;--surface-2:#171820;--surface-3:#1d1e28;--line:rgba(255,255,255,.085);--line-strong:rgba(255,255,255,.15);--text:#f6f4f8;--muted:#aaa8b7;--faint:#8a8798;--accent:#ff6388;--accent-2:#ff8da7;--accent-soft:rgba(255,99,136,.12);--ok:#7de0b8;--ok-soft:rgba(125,224,184,.11);--warn:#ffc36a;--warn-soft:rgba(255,195,106,.11);--danger:#ff8b8b;--danger-soft:rgba(255,139,139,.11);--radius:18px;--radius-sm:12px;--shadow:0 24px 70px rgba(0,0,0,.34);--ease:cubic-bezier(.2,.75,.25,1)}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 520px at 88% -10%,rgba(255,99,136,.09),transparent 64%),radial-gradient(760px 520px at -10% 35%,rgba(103,93,255,.065),transparent 65%),var(--bg);color:var(--text);font:14px/1.5 Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-feature-settings:"tnum" 1,"cv11" 1;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button{border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+[hidden]{display:none!important}
+.shell{min-height:100vh}
+.topbar{position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.055);background:rgba(9,9,13,.82);backdrop-filter:blur(18px)}
+.topbar-inner{width:min(100% - 48px,1400px);height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.mark{display:flex;align-items:center;gap:3px;height:32px;flex:none}
+.mark i{display:block;width:4px;border-radius:4px;background:var(--text);opacity:.96}
+.mark i:nth-child(1){height:11px}.mark i:nth-child(2){height:22px}.mark i:nth-child(3){height:32px}.mark i:nth-child(4){height:19px}.mark i:nth-child(5){height:26px}.mark i:nth-child(6){height:12px}
+.brand h1{font-size:19px;line-height:1.2;letter-spacing:-.035em;margin:0;font-weight:790}
+.brand p{margin:3px 0 0;color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-actions{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:12.5px}
+.top-actions time{white-space:nowrap}
+main{width:min(100% - 48px,1400px);margin:0 auto 34px}
+.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:18px 0 8px;margin-bottom:12px}
+.stat{position:relative;min-width:0;padding:0 22px 0 0}
+.stat::before{content:"";display:block;width:22px;height:2px;margin-bottom:9px;border-radius:2px;background:var(--accent);opacity:.85}
+.stat.ok::before{background:var(--ok)}.stat.warn::before{background:var(--warn)}.stat.plain::before{background:#8f8ba8}
+.stat-top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--muted);font-size:12.5px}
+.stat-ico{display:none}
+.stat strong{display:block;margin-top:6px;font-size:30px;line-height:1;letter-spacing:-.04em;font-weight:770}
+.stat small{display:block;margin-top:7px;color:var(--faint);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 342px;gap:20px;align-items:start}
+.orders-pane{min-width:0}
+.orders-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:2px 0 13px;flex-wrap:wrap}
+.title-block h2{margin:0;font-size:18px;line-height:1.25;letter-spacing:-.025em;font-weight:740}
+.title-block p{margin:3px 0 0;color:var(--muted);font-size:12.5px}
+.order-tools{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap}
+.search{position:relative;display:flex;align-items:center;min-width:0}
+.search svg{position:absolute;left:11px;width:15px;height:15px;color:var(--faint);pointer-events:none}
+.search input{width:190px;height:36px;padding:0 12px 0 33px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--text);font-size:13px}
+.search input::placeholder{color:var(--faint)}
+.filters{display:flex;gap:5px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.filter{height:28px;padding:0 10px;border-radius:8px;background:transparent;color:var(--muted);font-size:12.5px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.filter:hover{color:var(--text);background:rgba(255,255,255,.045)}
+.filter[aria-pressed=true]{color:#fff;background:var(--surface-3);box-shadow:0 1px 0 rgba(255,255,255,.05) inset}
+.filter b{font-weight:580;color:var(--faint);font-size:11.5px}.filter[aria-pressed=true] b{color:#cbc8d7}
+.orders-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.order-card{min-width:0;overflow:hidden;cursor:pointer;background:linear-gradient(180deg,rgba(24,25,34,.96),rgba(16,17,23,.98));border:1px solid var(--line);border-radius:var(--radius);transition:transform .22s var(--ease),border-color .22s var(--ease)}
+@media(hover:hover){.order-card:hover{transform:translateY(-2px);border-color:var(--line-strong)}}
+.order-card.is-active{border-color:rgba(255,99,136,.58);background:linear-gradient(180deg,rgba(30,27,38,.98),rgba(17,17,24,.98))}
+.preview-button{position:relative;display:block;width:100%;aspect-ratio:16/10;padding:0;overflow:hidden;background:#08080c;cursor:zoom-in}
+.preview-button img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .45s var(--ease),opacity .25s ease}
+@media(hover:hover){.preview-button:hover img{transform:scale(1.025);opacity:.94}}
+.preview-button::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgba(7,7,10,.45));pointer-events:none}
+.preview-hint{position:absolute;right:11px;bottom:11px;z-index:1;display:flex;align-items:center;gap:6px;width:max-content;max-width:calc(100% - 22px);height:29px;padding:0 10px;border:1px solid rgba(255,255,255,.13);border-radius:9px;background:rgba(12,12,17,.72);backdrop-filter:blur(9px);color:#fff;font-size:12px;font-weight:550;line-height:1;white-space:nowrap;opacity:0;transform:translateY(4px);transition:opacity .2s ease,transform .2s var(--ease)}
+.preview-hint svg{width:14px;height:14px;flex:none}
+.preview-button:hover .preview-hint,.preview-button:focus-visible .preview-hint{opacity:1;transform:none}
+.preview-empty{display:grid;width:100%;aspect-ratio:16/10;place-items:center;background:radial-gradient(circle at 50% 42%,#1b1c26,#0b0c11 70%);color:var(--faint);font-size:13px}
+.card-body{padding:15px 16px 16px}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.eyebrow{margin:0 0 4px;color:var(--faint);font-size:11px;line-height:1.25;letter-spacing:.09em;text-transform:uppercase}
+.card-top h3{margin:0;font-size:17px;line-height:1.3;letter-spacing:-.025em;font-weight:740}
+.status{display:inline-flex;align-items:center;font-size:12px;font-weight:650;white-space:nowrap;flex:none}
+.status-pending{color:var(--warn)}
+.status-packed{color:var(--ok)}
+.status-approved{color:#b9b0ff}
+.status-review,.status-error{color:var(--danger)}
+.status-draft,.status-stale,.status-other{color:var(--muted)}
+.status-quiet{font-size:12px;font-weight:560;color:var(--muted);white-space:nowrap;flex:none}
+.meta-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:11px}
+.chip{display:inline-flex;align-items:center;min-height:24px;padding:0 8px;border-radius:7px;background:rgba(255,255,255,.045);color:#c3c0cf;font-size:11.5px;white-space:nowrap}
+.chip.layout{color:#ffc2d0;background:var(--accent-soft)}
+.next-line{margin:11px 0 0;min-height:20px;color:var(--muted);font-size:12.8px;line-height:1.55;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.next-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:11px}
+.next-row .next-line{margin:0;flex:1;min-width:0}
+.detail-link{flex:none;height:24px;padding:0;background:none;color:#ff9db5;font-size:12px;font-weight:590}
+.detail-link:hover{color:#ffd3de}
+.card-actions{display:flex;align-items:center;gap:8px;margin-top:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:37px;padding:0 12px;border:1px solid transparent;border-radius:10px;background:var(--surface-3);color:var(--text);font-size:12.8px;font-weight:590;white-space:nowrap;transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.btn svg{width:14px;height:14px;flex:none}
+.btn:hover{background:#282936;border-color:var(--line-strong)}
+.btn.primary{background:linear-gradient(135deg,#ff6f91,#f34f77);color:#18080d;font-weight:720}
+.btn.primary:hover{background:linear-gradient(135deg,#ff7d9c,#ff5a82);border-color:transparent;transform:translateY(-1px)}
+.btn.ghost{background:rgba(255,255,255,.035);border-color:var(--line);color:#d0cdd9}
+.btn.small{height:31px;padding:0 10px;border-radius:9px;font-size:12px}
+.btn.icon{width:37px;padding:0;background:rgba(255,255,255,.035);border-color:var(--line);color:var(--muted);flex:none}
+.btn.icon:hover{color:#fff}
+.empty{display:grid;place-items:center;min-height:260px;border:1px dashed var(--line-strong);border-radius:var(--radius);color:var(--muted);text-align:center;background:rgba(18,19,25,.45)}
+.empty strong{display:block;color:var(--text);font-size:15px;margin-bottom:5px}
+.inspector{position:sticky;top:88px;min-width:0;max-height:calc(100vh - 104px);overflow-y:auto;scrollbar-width:thin;scroll-margin-top:84px;padding:15px 16px 16px;background:linear-gradient(155deg,rgba(27,27,38,.8),rgba(15,16,23,.74));border-radius:20px}
+.inspect-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.inspect-top h2{margin:0;font-size:19px;line-height:1.25;letter-spacing:-.03em;font-weight:750}
+.inspect-top p{margin:4px 0 0;color:var(--muted);font-size:12.5px}
+.progress{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:12px 0 11px}
+.step{position:relative;min-width:0;text-align:center;color:var(--faint);font-size:11.5px}
+.step:not(:last-child)::after{content:"";position:absolute;left:calc(50% + 11px);top:8px;width:calc(100% - 22px);height:1px;background:var(--line-strong)}
+.step.done:not(:last-child)::after{background:rgba(125,224,184,.45)}
+.step-dot{position:relative;z-index:1;display:grid;place-items:center;width:17px;height:17px;margin:0 auto 5px;border:1px solid var(--line-strong);border-radius:50%;background:var(--surface);color:transparent;font-size:10px}
+.step.done{color:#c9c6d4}.step.done .step-dot{background:rgba(125,224,184,.16);border-color:rgba(125,224,184,.45);color:var(--ok)}
+.step.current{color:var(--text)}.step.current .step-dot{border-color:var(--accent);box-shadow:0 0 0 4px rgba(255,99,136,.1)}
+.section-label{display:flex;align-items:center;gap:8px;margin:11px 0 6px;color:var(--faint);font-size:11px;font-weight:620;letter-spacing:.09em;text-transform:uppercase}
+.section-label::after{content:"";height:1px;flex:1;background:var(--line)}
+.next-box{padding:11px 12px;border-radius:14px;background:linear-gradient(145deg,rgba(255,99,136,.125),rgba(255,99,136,.045))}
+.next-box.packed{background:linear-gradient(145deg,rgba(125,224,184,.11),rgba(125,224,184,.035))}
+.next-box.review,.next-box.error{background:linear-gradient(145deg,rgba(255,139,139,.12),rgba(255,139,139,.04))}
+.next-box h3{margin:0;font-size:14px;line-height:1.45;font-weight:690}
+.next-box p{margin:4px 0 0;color:var(--muted);font-size:12.2px;line-height:1.5}
+.next-actions{display:flex;align-items:center;gap:8px;margin-top:11px}
+.next-actions .btn{min-height:38px;flex:1}
+.action-hint{margin-top:9px;padding:8px 9px;border:1px solid rgba(255,255,255,.075);border-radius:9px;background:rgba(7,7,11,.22);color:#bbb7c7;font-size:11.4px;line-height:1.5}
+.action-hint strong{color:#e9e6f0;font-weight:650}
+.command-details{margin-top:10px;border-top:1px solid rgba(255,255,255,.08);padding-top:8px}
+.command-details summary{cursor:pointer;color:var(--faint);font-size:11px;list-style:none;display:flex;align-items:center;justify-content:space-between}
+.command-details summary::-webkit-details-marker{display:none}
+.command-details summary::after{content:"+";font-size:15px;line-height:1}
+.command-details[open] summary::after{content:"−"}
+.command-label{margin-top:9px;color:var(--faint);font-size:11px;letter-spacing:.04em}
+.command{position:relative;margin-top:4px;padding:8px 36px 8px 9px;border-radius:10px;background:rgba(7,7,11,.6);color:#d7d3e0;font:11.3px/1.5 "Cascadia Code","SFMono-Regular",Consolas,monospace;white-space:pre-wrap;overflow-wrap:break-word;word-break:normal;user-select:all}
+.copy-float{position:absolute;right:6px;top:6px;display:grid;place-items:center;width:25px;height:25px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.045);color:var(--muted)}
+.copy-float:hover{color:#fff;background:rgba(255,255,255,.09)}
+.copy-float svg{width:13px;height:13px}
+.next-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;color:#ffc3d0;font-size:12.5px;font-weight:590}
+.next-link:hover{color:#fff}.next-link svg{width:13px;height:13px}
+.files{display:grid;gap:2px}
+.file-row{display:flex;align-items:center;gap:9px;min-height:34px;padding:3px 6px;border-radius:10px;transition:background .16s ease}
+.file-row:hover{background:rgba(255,255,255,.045)}
+.file-row-button{width:100%;background:transparent;color:inherit;text-align:left}
+.file-row-button:hover .file-action,.file-row-button:focus-visible .file-action{color:#fff;background:rgba(255,255,255,.065)}
+.file-ico{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:rgba(255,255,255,.05);color:#c9c5d6;flex:none}
+.file-ico svg{width:14px;height:14px}
+.file-copy{min-width:0;flex:1}
+.file-copy strong{display:block;font-size:12.4px;font-weight:580;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.file-copy small{display:block;margin-top:1px;color:var(--faint);font-size:11px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.file-action{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:transparent;color:var(--faint);flex:none}
+.file-action:hover{color:#fff;background:rgba(255,255,255,.065)}
+.file-action svg{width:14px;height:14px}
+details.tracks{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+details.tracks summary{cursor:pointer;color:#d8d5e2;font-size:12.5px;font-weight:590;list-style:none;display:flex;align-items:center;justify-content:space-between}
+details.tracks summary::-webkit-details-marker{display:none}
+details.tracks summary::after{content:"+";color:var(--faint);font-size:16px;font-weight:400}
+details.tracks[open] summary::after{content:"−"}
+details.tracks:not([open]) .track-list{display:none}
+.track-list{list-style:none;margin:11px 0 0;padding:0 4px 0 0;display:grid;gap:7px;max-height:min(300px,40vh);overflow:auto;scrollbar-width:thin}
+.track-list li{display:grid;grid-template-columns:25px minmax(0,1fr);gap:7px;align-items:baseline}
+.track-copy{display:block;min-width:0}
+.track-no{color:var(--faint);font-size:11.5px}
+.track-name{display:block;font-size:12.4px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-artist{display:block;color:var(--faint);font-size:11.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+footer{width:min(100% - 48px,1400px);margin:0 auto;padding:0 0 26px;color:var(--faint);font-size:11.8px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer code{font:11.5px "Cascadia Code",Consolas,monospace;color:#a9a5b6}
+.modal{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:24px}
+.modal-backdrop{position:absolute;inset:0;background:rgba(4,4,7,.82);backdrop-filter:blur(12px)}
+.modal-card{position:relative;width:min(1240px,96vw);max-height:92vh;display:grid;grid-template-columns:minmax(0,1fr) 300px;overflow:hidden;border:1px solid var(--line-strong);border-radius:22px;background:#111218;box-shadow:0 32px 100px rgba(0,0,0,.55)}
+.modal-stage{min-width:0;min-height:360px;display:grid;place-items:center;padding:18px;background:#08080c}
+.modal-stage img{display:block;max-width:100%;max-height:calc(92vh - 36px);object-fit:contain;border-radius:12px}
+.modal-info{padding:22px;overflow:auto;border-left:1px solid var(--line)}
+.modal-info h2{margin:2px 0 0;font-size:21px;letter-spacing:-.03em;line-height:1.3}
+.modal-info .meta-row{margin-top:10px}
+.modal-close{position:absolute;right:12px;top:12px;z-index:2;width:34px;height:34px;border:1px solid rgba(255,255,255,.15);border-radius:10px;background:rgba(12,12,17,.78);color:#fff;font-size:19px;line-height:1;backdrop-filter:blur(10px)}
+.modal-info .section-label{margin-top:19px}
+.action-dialog{position:relative;width:min(464px,calc(100vw - 28px));padding:23px;border:1px solid var(--line-strong);border-radius:20px;background:linear-gradient(165deg,#1b1c26,#111218 70%);box-shadow:var(--shadow);color:var(--text)}
+.action-dialog h2{margin:3px 36px 0 0;font-size:22px;line-height:1.25;letter-spacing:-.035em}
+.action-dialog>p{margin:9px 0 0;color:var(--muted);font-size:13px;line-height:1.65}
+.action-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:rgba(7,7,11,.34)}
+.action-summary span{color:var(--muted);font-size:11.5px}
+.action-summary strong{display:block;margin-top:2px;font-size:14px;line-height:1.3}
+.action-summary .action-version{padding:5px 8px;border-radius:7px;background:var(--accent-soft);color:#ffc2d0;font-size:12px;font-weight:650;flex:none}
+.action-basis{display:grid;gap:6px;margin-top:15px;color:#dad7e3;font-size:12.5px;font-weight:590}
+.action-basis textarea{width:100%;min-height:82px;resize:vertical;padding:10px 11px;border:1px solid var(--line-strong);border-radius:10px;background:#0c0d13;color:var(--text);font:13px/1.55 inherit;outline:none}
+.action-basis textarea:focus{border-color:rgba(255,157,181,.72);box-shadow:0 0 0 3px rgba(255,99,136,.11)}
+.action-basis textarea::placeholder{color:var(--faint)}
+.action-basis small{color:var(--faint);font-size:11.2px;font-weight:400;line-height:1.45}
+.action-error{margin-top:10px;padding:9px 10px;border:1px solid rgba(255,139,139,.25);border-radius:9px;background:var(--danger-soft);color:#ffc3c3;font-size:12px;line-height:1.45}
+.action-buttons{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+.btn[disabled]{cursor:wait;opacity:.58;transform:none}
+.recover-copy{margin:0 0 12px;color:var(--muted);font-size:12.6px;line-height:1.6}
+.recover-actions{display:flex;gap:8px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:26px;z-index:80;transform:translate(-50%,14px);padding:10px 14px;border:1px solid var(--line-strong);border-radius:11px;background:#22232d;color:#fff;font-size:12.8px;box-shadow:0 14px 40px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+body.modal-open{overflow:hidden}
+@media(max-width:1180px){
+ .workspace{grid-template-columns:1fr}
+ .inspector{position:static;order:2;max-height:none;overflow:visible}
+ .orders-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+ .topbar-inner,main,footer{width:min(100% - 28px,700px)}
+ .top-actions time{display:none}
+ .orders-grid{grid-template-columns:1fr}
+ .orders-head{align-items:flex-start}
+ .order-tools{width:100%;justify-content:flex-start}
+ .search{flex:1;min-width:150px}.search input{width:100%;font-size:16px}
+ .filters{order:3;width:100%;overflow:auto}
+ .modal{padding:12px}.modal-card{width:100%;max-height:96vh;grid-template-columns:1fr}
+ .modal-stage{min-height:220px;max-height:54vh;padding:12px}.modal-stage img{max-height:calc(54vh - 24px)}
+ .modal-info{border-left:0;border-top:1px solid var(--line);padding:17px}
+ .action-dialog{padding:19px}.action-basis textarea{font-size:16px}
+}
+@media(max-width:520px){
+ .topbar-inner{height:60px}.brand p{display:none}.brand h1{font-size:17px}
+ .mark{height:27px;transform:scale(.88);transform-origin:left center}
+ .top-actions .btn{padding:0 10px;font-size:12px}
+ .summary{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:11px 0 4px;margin-bottom:8px}
+ .stat{padding:0 7px 0 0}.stat::before{width:16px;margin-bottom:6px}
+ .stat-top{font-size:11px}.stat-ico,.stat small{display:none}.stat strong{margin-top:4px;font-size:22px}
+ .order-tools{gap:8px}.filter{padding:0 8px}
+ .card-actions{flex-wrap:wrap}.card-actions .btn:not(.icon){flex:1}
+ .action-buttons .btn{flex:1}
+ .progress{margin-top:11px}
+ footer{padding-bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+.orders-pane,.inspector,.card-top>div,.inspect-top>div{min-width:0;overflow-wrap:anywhere}
+.card-actions{display:flex;flex-wrap:wrap}
+.track-list{max-height:50vh}
+@media(max-width:600px){.summary{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.stat small{display:none}}
+.filters{flex-wrap:wrap;min-width:0}
+.toolbar{flex-wrap:wrap}
+.inspector p{font-size:13px;line-height:1.7;color:#c3c0cf}
+</style>
+<div class="shell">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" aria-label="年度歌单工作室">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <div><h1>歌单工作台</h1><p id="brandSub"></p></div>
+      </div>
+      <div class="top-actions">
+        <time id="generatedAt"></time>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="summary" id="summary" aria-label="歌单概览"></section>
+    <div class="workspace">
+      <section class="orders-pane" aria-labelledby="ordersTitle">
+        <div class="orders-head">
+          <div class="title-block">
+            <h2 id="ordersTitle">共享歌单</h2>
+            <p id="resultCount" aria-live="polite"></p>
+          </div>
+          <div class="order-tools">
+            <label class="search" for="orderSearch">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+              <input id="orderSearch" type="search" autocomplete="off" placeholder="搜索歌单、曲名或歌手">
+            </label>
+            <div class="filters" id="filters" role="group" aria-label="筛选歌单"></div>
+          </div>
+        </div>
+        <div class="orders-grid" id="ordersGrid"></div>
+        <div class="empty" id="empty" hidden></div>
+      </section>
+      <aside class="inspector" id="inspector" aria-label="当前歌单详情"></aside>
+    </div>
+  </main>
+</div>
+<script id="workbench-data" type="application/json">__WORKBENCH_DATA__</script>
+<script>
+const DATA=JSON.parse(document.getElementById("workbench-data").textContent)
+let orders=DATA.orders
+const state={filter:"all",search:"",selectedId:null}
+const $=id=>document.getElementById(id)
+const grid=$("ordersGrid"),inspector=$("inspector"),filters=$("filters")
+const ICON={
+  all:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="6" height="6" rx="1.5"></rect><rect x="14" y="4" width="6" height="6" rx="1.5"></rect><rect x="4" y="14" width="6" height="6" rx="1.5"></rect><rect x="14" y="14" width="6" height="6" rx="1.5"></rect></svg>',
+  wait:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"></circle><path d="M12 7.5V12l3 2"></path></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m5 12.5 4.2 4.2L19 6.8"></path></svg>',
+  music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 17.5V6.5l9-2v10.8"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="15.5" cy="15.5" r="2.5"></circle></svg>',
+  eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.8 12s3.2-5.5 9.2-5.5 9.2 5.5 9.2 5.5-3.2 5.5-9.2 5.5S2.8 12 2.8 12Z"></path><circle cx="12" cy="12" r="2.3"></circle></svg>',
+  edit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m14.5 5.5 4 4"></path><path d="M5 19l1.1-5.2L16.7 3.2l4.1 4.1L10.2 17.9 5 19Z"></path></svg>',
+}
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))
+const filterDefs=[
+  {key:"all",label:"全部",test:()=>true},
+  {key:"ready",label:"已收录",test:o=>o.count>0},
+  {key:"pending",label:"待添加",test:o=>!o.count},
+  ...Object.entries({draft:"草稿",making:"制作中",proof:"待校样",revision:"待改稿",approved:"已确认",packed:"已打包"}).map(([key,label])=>({key,label,test:o=>o.status_kind===key})),
+  ...Object.entries({list:"文字歌单",grid:"九宫格","full-gallery":"全曲总览"}).map(([key,label])=>({key,label,test:o=>o.layout===key}))
+]
+function orderById(id){return orders.find(order=>order.id===id)}
+function selectedOrder(){return orderById(state.selectedId)}
+function searchText(order){
+  return [order.id,order.orderNumber,order.year,order.customer,order.status,order.brand,order.author,order.layout_label,...order.tracks.flatMap(track=>[track.title,track.artist])].join(" ").toLowerCase()
+}
+function visibleOrders(){
+  const filter=filterDefs.find(item=>item.key===state.filter)||filterDefs[0]
+  return orders.filter(order=>filter.test(order)&&(!state.search||searchText(order).includes(state.search)))
+}
+function ensureSelection(){
+  const visible=visibleOrders()
+  if(!visible.some(order=>order.id===state.selectedId))state.selectedId=visible[0]?.id||null
+  return visible
+}
+function renderSummary(){
+  const packed=orders.filter(order=>order.status_kind==="packed").length
+  const tracks=orders.reduce((sum,order)=>sum+order.count,0)
+  $("summary").innerHTML=[
+    ["plain","共享歌单",orders.length,"当前工作区",ICON.all],
+    ["ok","已打包",packed,"可下载最终 ZIP",ICON.check],
+    ["warn","待处理",orders.length-packed,"尚未打包",ICON.wait],
+    ["plain","曲目总数",tracks,orders.map(order=>order.count).join(" + ")||"暂无曲目",ICON.music]
+  ].map(([tone,label,value,note,icon])=>`<article class="stat ${tone}"><div class="stat-top"><span>${label}</span><span class="stat-ico">${icon}</span></div><strong>${value}</strong><small>${esc(note)}</small></article>`).join("")
+}
+function renderFilters(){
+  filters.innerHTML=filterDefs.map(item=>{
+    const count=orders.filter(item.test).length
+    return `<button class="filter" type="button" data-filter="${item.key}" aria-pressed="${state.filter===item.key}">${item.label}<b>${count}</b></button>`
+  }).join("")
+}
+function renderOrders(){
+  const visible=ensureSelection()
+  $("resultCount").textContent=`显示 ${visible.length} 张歌单`
+  grid.innerHTML=visible.map(order=>{
+    const first=order.tracks[0]
+    return `<article class="order-card ${order.id===state.selectedId?"is-active":""}" data-order="${esc(order.id)}">
+      <div class="card-body">
+        <div class="card-top"><div><p class="eyebrow">#${esc(order.orderNumber)} · ${esc(order.version)}</p>
+          <h3>${esc(order.brand)}</h3></div><span class="status-quiet">${esc(order.status)}</span></div>
+        <div class="meta-row"><span class="chip layout">${esc(order.layout_label)}</span><span class="chip">${esc(order.year)} 年</span><span class="chip">${order.files} 份素材</span></div>
+        <div class="next-row"><span class="chip">${order.count} 首</span>
+          <p class="next-line">${first?esc(first.title+" · "+first.artist):"还没有曲目"}</p></div>
+        <div class="card-actions">
+          <button class="btn primary" data-order-detail="${esc(order.id)}">${ICON.eye}${esc(order.primary_action.label)}</button>
+          <button class="btn ghost" data-edit="${esc(order.id)}">${ICON.edit}编辑歌单</button>
+        </div>
+      </div>
+    </article>`
+  }).join("")
+  if(!visible.length){
+    $("empty").textContent=orders.length?"没有匹配的歌单":"返回共享歌单，创建第一张歌单。"
+  }
+  $("empty").hidden=visible.length>0
+}
+function renderInspector(){
+  const order=selectedOrder()
+  if(!order){
+    inspector.hidden=true
+    return
+  }
+  inspector.hidden=false
+  const tracks=order.tracks.length?`<details class="tracks"><summary>曲目 · ${order.count} 首</summary><ol class="track-list" tabindex="0" aria-label="曲目列表">${order.tracks.map(track=>`<li><span class="track-no">${String(track.index).padStart(2,"0")}</span><span class="track-copy"><span class="track-name">${esc(track.title)}</span><span class="track-artist">${esc(track.artist)}</span></span></li>`).join("")}</ol></details>`:""
+  inspector.innerHTML=`<div class="inspect-top"><div><p class="eyebrow">当前歌单</p><h2>${esc(order.brand)}</h2></div>
+    <span class="chip">${esc(order.version)}</span></div>
+    <p>#${esc(order.orderNumber)} · ${esc(order.year)} · ${esc(order.layout_label)} · ${esc(order.status)}<br>作者 ${esc(order.author)} · 客户 ${esc(order.customer||"未填写")}<br>${esc(order.notes)}</p>
+    <div class="progress">${order.steps.map(s=>`<div class="step ${s.done?"done":""}"><span class="step-dot">✓</span>${esc(s.label)}</div>`).join("")}</div>
+    <p>${order.files} 份素材 · 歌词 ${order.lyrics} · 曲目备注 ${order.remarks}</p>
+    <div class="card-actions"><button class="btn ghost" data-panel="metadata">订单信息</button>
+    <button class="btn primary" data-panel="files">文件管理 / 上传素材</button>
+    ${order.files?'<button class="btn" data-panel="preview">预览</button>':""}
+    <button class="btn" data-panel="delivery">${order.status_kind==="packed"?"下载 ZIP":order.status_kind==="approved"?"生成 ZIP":"确认校样"}</button></div>
+    ${tracks||"<p>还没有曲目</p>"}`
+  const list=inspector.querySelector("details")
+  if(list)list.open=true
+}
+function render(){
+  renderSummary();renderFilters();renderOrders();renderInspector()
+  $("generatedAt").textContent=`汇总于 ${DATA.generated_label}`
+  $("brandSub").textContent=DATA.workspace
+}
+function selectOrder(id){
+  if(!orderById(id))return
+  state.selectedId=id
+  renderOrders();renderInspector()
+}
+function revealInspector(){
+  if(!window.matchMedia("(max-width:1180px)").matches)return
+  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  inspector.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"})
+}
+inspector.addEventListener("click",event=>{
+  const panel=event.target.closest("[data-panel]")?.dataset.panel
+  if(panel)parent.postMessage({panel,id:Number(state.selectedId)},"*")
+})
+window.addEventListener("message",event=>{
+  if(event.source!==parent||!event.data?.dashboard)return
+  Object.assign(DATA,event.data.dashboard)
+  orders=DATA.orders
+  render()
+})
+grid.addEventListener("click",event=>{
+  const edit=event.target.closest("[data-edit]")
+  if(edit){
+    parent.postMessage({editPlaylist:Number(edit.dataset.edit)},"*")
+    return
+  }
+  const detail=event.target.closest("[data-order-detail]")
+  const card=event.target.closest(".order-card")
+  if(detail){
+    event.preventDefault()
+    selectOrder(detail.dataset.orderDetail)
+    revealInspector()
+    return
+  }
+  if(card&&!event.target.closest("a,button")){
+    selectOrder(card.dataset.order)
+    revealInspector()
+  }
+})
+filters.addEventListener("click",event=>{
+  const button=event.target.closest("[data-filter]")
+  if(!button)return
+  state.filter=button.dataset.filter
+  for(const item of filters.querySelectorAll("[data-filter]"))item.setAttribute("aria-pressed",String(item.dataset.filter===state.filter))
+  renderOrders();renderInspector()
+})
+$("orderSearch").addEventListener("input",event=>{
+  state.search=event.target.value.trim().toLowerCase()
+  renderOrders();renderInspector()
+})
+render()
+</script>

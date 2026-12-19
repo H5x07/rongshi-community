@@ -1,0 +1,51 @@
+import { strict as assert } from "node:assert";
+import { mkdtempSync, rmSync } from "node:fs";
+import { join } from "node:path";
+import { tmpdir } from "node:os";
+import { spawnSync } from "node:child_process";
+import { eq } from "drizzle-orm";
+async function main() {
+ const dir = mkdtempSync(join(tmpdir(), "rongshi-interactions-")); process.env.DATABASE_URL = join(dir, "fixture.db");
+ const migration = spawnSync(process.execPath, ["node_modules/drizzle-kit/bin.cjs", "migrate"], { env: process.env, encoding: "utf8" }); assert.equal(migration.status, 0, migration.stdout + migration.stderr);
+ const { db } = await import("../lib/db"); const s = await import("../lib/db/schema"); const r = await import("../lib/project-runtime"); const { readProjectRuntime } = await import("../lib/projects"); const { filteredProjects, projectInbox } = await import("../lib/project-list");
+ try {
+ const now = new Date(); for (let id = 1; id <= 5; id++) db.insert(s.users).values({ id, username: `fixture${id}`, passwordHash: "unused", role: id === 5 ? "admin" : "member", createdAt: now, updatedAt: now }).run();
+ db.insert(s.projects).values({ id: 1, name: "Interaction fixture", detail: "verify", ownerId: 1, source: "member", status: "active", createdAt: now, updatedAt: now }).run();
+ for (let userId = 2; userId <= 4; userId++) db.insert(s.projectMembers).values({ projectId: 1, userId, role: userId === 4 ? "project_admin" : "member", status: "active", joinedAt: now, createdAt: now, updatedAt: now }).run();
+ db.insert(s.projectStages).values({ id: 1, projectId: 1, name: "Stage", orderIndex: 0, status: "current", createdAt: now, updatedAt: now }).run();
+ for (const [id, moduleType] of [[1, "task"], [2, "proposal"], [3, "vote"]] as const) db.insert(s.projectModules).values({ id, projectId: 1, stageId: 1, moduleType, displayName: moduleType, orderIndex: id, runtimeStatus: id === 1 ? "active" : "pending", status: "active", config: '{"claimMode":"open"}', createdAt: now, updatedAt: now }).run();
+ r.createProjectTask(1, 1, 1, "Task", "", ""); const task = db.select().from(s.projectTasks).get()!;
+ r.updateProjectTask(2, 1, 1, task.id, "claim", "", "");
+ assert.throws(() => r.updateProjectTask(3, 1, 1, task.id, "assign", "", 3)); assert.throws(() => r.updateProjectTask(3, 1, 1, task.id, "status", "done", ""));
+ assert.throws(() => r.createTaskUpdate(3, 1, 1, task.id, "forbidden", "progress")); assert.throws(() => r.createTaskUpdate(5, 1, 1, task.id, "admin forbidden", "feedback"));
+ r.createTaskUpdate(2, 1, 1, task.id, "first submission", "progress"); r.createTaskUpdate(2, 1, 1, task.id, "completed work", "feedback"); r.updateProjectTask(2, 1, 1, task.id, "status", "done", "");
+ r.createTaskUpdate(4, 1, 1, task.id, "manager feedback", "feedback"); r.createTaskComment(3, 1, 1, task.id, "discussion", null); const comment = db.select().from(s.taskComments).get()!; r.createTaskComment(4, 1, 1, task.id, "manager reply", comment.id);
+ const submission = db.select().from(s.taskUpdates).get()!;
+ assert.throws(() => r.manageTaskInteraction(3, 1, 1, task.id, submission.id, "update", "resolve", ""));
+ r.manageTaskInteraction(4, 1, 1, task.id, submission.id, "update", "resolve", ""); assert.equal(db.select().from(s.taskUpdates).where(eq(s.taskUpdates.id, submission.id)).get()?.status, "resolved");
+ assert.throws(() => r.manageTaskInteraction(4, 1, 1, task.id, submission.id, "update", "edit", "manager cannot rewrite author"));
+ r.manageTaskInteraction(2, 1, 1, task.id, submission.id, "update", "edit", "corrected submission");
+ assert.equal(db.select().from(s.taskUpdates).where(eq(s.taskUpdates.id, submission.id)).get()?.status, "open");
+ assert.throws(() => r.manageTaskInteraction(2, 1, 1, task.id, comment.id, "comment", "edit", "not my comment"));
+ r.manageTaskInteraction(3, 1, 1, task.id, comment.id, "comment", "edit", "corrected comment");
+ const content = await import("../lib/community-content");
+ const discussion = content.createProjectContent(1, 1, "comment", "owner discussion");
+ content.createProjectContent(2, 1, "comment", "member reply", discussion.id);
+ assert.throws(() => content.editProjectContent(2, 1, discussion.id, "forbidden"));
+ content.editProjectContent(1, 1, discussion.id, "edited owner discussion");
+  const ownDiscussion = content.createProjectContent(3, 1, "comment", "my visible comment"); assert.throws(() => content.moderateProjectContent(3, ownDiscussion.id, "hidden"));
+ assert.throws(() => content.moderateProjectContent(5, discussion.id, "hidden"));
+ assert.equal(readProjectRuntime(1, 4)!.runtimeByModule[1].tasks[0].updates.length, 3); assert.equal(readProjectRuntime(1, 5, "admin")!.runtimeByModule[1].tasks.length, 0); assert.throws(() => r.createTaskUpdate(2, 2, 1, task.id, "cross project", "progress"));
+ db.update(s.projectModules).set({ runtimeStatus: "completed" }).where(eq(s.projectModules.id, 1)).run(); assert.throws(() => r.createTaskComment(2, 1, 1, task.id, "closed", null));
+ db.update(s.projectModules).set({ runtimeStatus: "active" }).where(eq(s.projectModules.id, 2)).run(); r.createProjectProposal(2, 1, 2, "Proposal", "Body"); const proposal = db.select().from(s.proposals).get()!;
+ assert.throws(() => r.editOwnProposal(3, 1, 2, proposal.id, "hack", "hack", false)); r.editOwnProposal(2, 1, 2, proposal.id, "Edited", "Body", false); r.createProposalComment(1, 1, 2, proposal.id, "owner participates"); r.updateProjectProposal(4, 1, 2, proposal.id, "accepted", "adopted with explanation"); assert.throws(() => r.editOwnProposal(2, 1, 2, proposal.id, "late", "late", true));
+ r.createProjectProposal(2, 1, 2, "Withdraw", "Body"); const withdrawal = db.select().from(s.proposals).all()[1]; r.editOwnProposal(2, 1, 2, withdrawal.id, "", "", true); assert.equal(db.select().from(s.proposals).where(eq(s.proposals.id, withdrawal.id)).get()?.status, "archived");
+ db.update(s.projectModules).set({ runtimeStatus: "completed" }).where(eq(s.projectModules.id, 2)).run(); db.update(s.projectModules).set({ runtimeStatus: "active" }).where(eq(s.projectModules.id, 3)).run(); r.saveProjectVote(1, 1, 3, "Choose", "yes\nno", "", false, "majority", 50); r.castProjectVote(2, 1, 3, "yes"); r.castProjectVote(1, 1, 3, "no"); assert.throws(() => r.castProjectVote(2, 1, 3, "no")); assert.throws(() => r.saveProjectVote(1, 1, 3, "Changed", "yes\nno", "", false, "majority", 50));
+ assert.equal(filteredProjects(2, { role: "owner" }).length, 0); assert.equal(filteredProjects(4, { role: "manager" }).length, 1); assert.equal(filteredProjects(5, { role: "manager" }).length, 0); assert.equal(filteredProjects(2, { q: "Interaction", role: "member" }).length, 1); assert.equal(filteredProjects(2, { q: "absent" }).length, 0); assert.equal(projectInbox(5).events.length, 0); assert(db.select().from(s.projectHistory).all().some((e) => e.kind === "task_update")); assert.deepEqual(db.$client.pragma("foreign_key_check"), []);
+ const governance = await import("../lib/project-governance");
+ assert(governance.manageProjectMember(3, 1, 2, "leave").error); assert(governance.manageProjectMember(3, 1, 3, "leave").ok); assert.equal(filteredProjects(3, { role: "member" }).length, 0); assert.equal(projectInbox(3).events.length, 0);
+ assert(db.select().from(s.projectHistory).all().some((event) => event.kind === "discussion_created"));
+ console.log("Interaction verification passed: full migrations, assignee authorization, repeat submissions, manager feedback/reply/resolve, author edit and comment moderation, project discussion replies/ownership, member exit, owner participation, cross-project/closed/guest denial, proposal author lifecycle, single vote/locked config, activity and filter scope");
+ } finally { db.$client.close(); rmSync(dir, { recursive: true, force: true }); }
+}
+main().catch((e) => { console.error(e); process.exitCode = 1; });

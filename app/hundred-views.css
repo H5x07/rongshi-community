@@ -1,0 +1,112 @@
+/* 溶蚀百景 · 壹 | no scene assets are loaded for other themes */
+.dawn-title {display:none}
+html[data-theme=ukiyo] .app-shell[data-section=home] {
+  --ink:#242d2b; --ink-2:#383d34; --muted:#595749; --paper:#f6edd5; --sheet:#fff8e6;
+  --line:#cec1a2; --line-strong:#99876b; --rule:#42382c; --seal:#a63821; --seal-ink:#932e1c;
+  --sunrise:url('./prints/dawn.webp'); --scene:clamp(550px,54vw,860px); --sky:clamp(250px,23vw,370px);
+  position:relative; isolation:isolate; background:var(--paper);overflow-wrap:anywhere;
+}
+html[data-theme=ukiyo] [data-section=home]::before,
+html[data-theme=ukiyo] [data-section=home]::after {content:"";position:absolute;inset:0 0 auto;height:var(--scene);z-index:-1;pointer-events:none;background:var(--sunrise) center top / 100% 100% no-repeat}
+html[data-theme=ukiyo] [data-section=home]::before {top:calc(var(--scene) * -.115);mask-image:linear-gradient(black 49%,transparent 73%)}
+html[data-theme=ukiyo] [data-section=home]::after {inset:auto 0 0;height:clamp(125px,14vw,225px);background-position:center bottom;background-size:100% var(--scene);mask-image:linear-gradient(transparent,black 70%)}
+html[data-theme=ukiyo] [data-section=home] .main-area {background:none;padding-bottom:clamp(115px,12vw,200px)}
+html[data-theme=ukiyo] [data-section=home] .sidebar {
+  background:linear-gradient(170deg,#142c2bee,#193536ed 45%,#10292afb),var(--sunrise) left top/auto 100%;
+  border-right:4px double #c9ab72;--ink:#ffefc9;--muted:#d0d6bf;--ink-2:#f6e8c7;--line:#8c876a;--line-strong:#9a8f69;
+}
+html[data-theme=ukiyo] [data-section=home] .sidebar .nav-item {border-radius:0;font:600 16px/1.5 var(--font-serif);letter-spacing:.1em;min-height:44px}
+html[data-theme=ukiyo] [data-section=home] .sidebar .nav-item-active {color:#352c1e;background:#f8e9c7;box-shadow:inset 4px 0 var(--seal);clip-path:polygon(0 0,100% 0,97% 48%,100% 100%,0 100%)}
+html[data-theme=ukiyo] [data-section=home] .sidebar .nav-item-active::after {content:"";width:8px;height:8px;margin-left:auto;margin-right:8px;background:var(--seal);transform:rotate(45deg)}
+html[data-theme=ukiyo] [data-section=home] .brand strong {letter-spacing:.05em}
+html[data-theme=ukiyo] [data-section=home] .topbar {background:none;border:0;position:relative;z-index:3;padding:12px clamp(22px,3vw,54px) 0}
+html[data-theme=ukiyo] [data-section=home] .top-actions {background:var(--paper);padding:3px;border:1px solid var(--rule);box-shadow:2px 2px #40251540}
+html[data-theme=ukiyo] [data-section=home] .content-wrap {max-width:1460px;padding:0 clamp(24px,3.2vw,58px) 24px}
+html[data-theme=ukiyo] [data-section=home] .page-heading {position:relative;min-height:calc(var(--sky) - 60px);padding:24px 12px 24px 84px;width:62%;margin:0;border:0;background:radial-gradient(ellipse at 38% 54%,#fff0cc 8%,#f9e9c8eb 32%,transparent 72%);gap:7px}
+html[data-theme=ukiyo] [data-section=home] .page-heading::before {content:none}
+html[data-theme=ukiyo] [data-section=home] .page-heading h1 {font-size:clamp(30px,2.7vw,46px);text-shadow:0 0 10px var(--paper);max-width:100%}
+html[data-theme=ukiyo] [data-section=home] .page-date {font-weight:600;letter-spacing:.09em}
+html[data-theme=ukiyo] [data-section=home] .heading-copy {color:var(--ink-2);font:500 16px/1.6 var(--font-serif)}
+html[data-theme=ukiyo] [data-section=home] .dawn-title {position:absolute;left:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:row-reverse;align-items:flex-start;gap:4px;background:#faeac4;color:#342617;padding:8px 6px 12px;border:3px double #402f21;box-shadow:2px 3px #45230f44;font-family:var(--font-serif);line-height:1.15}
+.dawn-title :is(span,strong) {writing-mode:vertical-rl;letter-spacing:.12em}
+.dawn-title span {font-size:13px;color:var(--seal-ink)}
+.dawn-title strong {font-size:22px}
+.dawn-title i {position:absolute;bottom:10px;right:5px;font:600 13px/18px var(--font-serif);text-align:center;width:18px;background:var(--seal);color:var(--sheet)}
+html[data-theme=ukiyo] [data-section=home] .home-grid {background:linear-gradient(#fbf3dfe8,#faf1dc 110px,#f9efd8ef);border-block:4px double var(--rule);padding:clamp(18px,2vw,34px);gap:clamp(24px,2.8vw,46px);box-shadow:0 5px 15px #432b0d12}
+html[data-theme=ukiyo] [data-section=home] .home-main {gap:30px}
+html[data-theme=ukiyo] [data-section=home] .home-side {min-width:0;position:static;gap:26px}
+html[data-theme=ukiyo] [data-section=home] .side-block {padding:0;background:none;border:0;min-width:0}
+html[data-theme=ukiyo] [data-section=home] :is(.section-row,.side-block-head) {align-items:center;margin:0;min-height:40px;padding-bottom:9px;border-bottom:1px solid var(--rule);flex-wrap:wrap;gap:6px}
+html[data-theme=ukiyo] [data-section=home] :is(.section-title,.side-block-head h3) {font:700 19px/1.45 var(--font-serif)}
+html[data-theme=ukiyo] [data-section=home] :is(.section-title,.side-block-head h3)::before {content:"";display:inline-block;width:5px;height:1em;vertical-align:-.1em;background:var(--seal);margin-right:9px}
+html[data-theme=ukiyo] [data-section=home] .ledger {border:0}
+html[data-theme=ukiyo] [data-section=home] .ledger-row {padding:13px 2px;gap:8px}
+html[data-theme=ukiyo] [data-section=home] .ledger-title {font-size:17px}
+html[data-theme=ukiyo] [data-section=home] .ledger-row:hover {background:#eddfbb}
+html[data-theme=ukiyo] [data-section=home] .primary-button {background:#234241;color:#ffefd2;box-shadow:none;border:1px solid #142927;border-radius:2px}
+html[data-theme=ukiyo] [data-section=home] .primary-button:hover {background:#142c2b}
+html[data-theme=ukiyo] [data-section=home] .personal-todo-form input {min-width:0;background:var(--sheet)}
+html[data-theme=ukiyo] [data-section=home] .main-area :focus-visible {outline:3px solid var(--seal);outline-offset:2px}
+@media(min-width:1101px){
+ html[data-theme=ukiyo] [data-section=home] .home-grid {grid-template-columns:minmax(0,1.55fr) minmax(295px,1fr)}
+ html[data-theme=ukiyo] [data-section=home] .home-side {padding-left:clamp(16px,2vw,31px);border-left:1px solid var(--line-strong)}
+}
+@media(max-width:1100px){
+ html[data-theme=ukiyo] [data-section=home] .home-grid {grid-template-columns:minmax(0,1fr)}
+ html[data-theme=ukiyo] [data-section=home] .page-heading {width:67%;padding-left:72px}
+}
+@media(max-width:860px){
+ html[data-theme=ukiyo] [data-section=home] .topbar {position:sticky;top:0;background:var(--paper);padding:0 12px;border-bottom:1px solid var(--rule)}
+ html[data-theme=ukiyo] [data-section=home] .top-actions {background:none;border:0;box-shadow:none;padding:0}
+ html[data-theme=ukiyo] [data-section=home] .mobile-nav-backdrop {z-index:31}
+ html[data-theme=ukiyo] [data-section=home] .sidebar {z-index:32}
+ html[data-theme=ukiyo] .app-shell[data-section=home] {--scene:66vw}
+ html[data-theme=ukiyo] [data-section=home]::before {top:56px;mask-image:linear-gradient(black 52%,transparent 84%)}
+ html[data-theme=ukiyo] [data-section=home] .content-wrap {padding-inline:clamp(12px,3vw,24px)}
+ html[data-theme=ukiyo] [data-section=home] .page-heading {width:100%;margin-top:30vw;padding:15px 4px 20px 70px;min-height:134px;gap:4px;background:linear-gradient(transparent,#f7edd3ea 22%,var(--paper) 94%)}
+ html[data-theme=ukiyo] [data-section=home] .page-heading h1 {font-size:26px}
+ html[data-theme=ukiyo] [data-section=home] .heading-copy {font-size:14px}
+ html[data-theme=ukiyo] [data-section=home] .dawn-title {left:4px}
+ html[data-theme=ukiyo] [data-section=home] .personal-todo-form input {font-size:16px}
+ html[data-theme=ukiyo] [data-section=home] .home-grid {padding:16px 8px}
+}
+@media(max-width:480px){html[data-theme=ukiyo] [data-section=home] .section-count {font-size:13px;letter-spacing:0}html[data-theme=ukiyo] [data-section=home] .section-row .text-button {min-height:34px}}
+html[data-theme=ukiyo] [data-section=home] .page-heading h1 {text-wrap:balance;text-shadow:0 0 3px var(--paper),0 0 8px var(--paper),0 0 14px var(--paper)}
+@media(min-width:861px) and (max-width:1000px){html[data-theme=ukiyo] [data-section=home] .theme-switch-compact .theme-switch-icon {display:none}}
+@media(max-width:860px){html[data-theme=ukiyo] [data-section=home] .page-heading {padding-left:82px;min-height:148px}}
+
+@media(max-width:540px){
+ html[data-theme=ukiyo] [data-section=home]::before {top:calc(56px - 7vw)}
+ html[data-theme=ukiyo] [data-section=home] .page-heading {margin-top:23vw;min-height:110px;padding:10px 0 12px 64px;gap:2px}
+ html[data-theme=ukiyo] [data-section=home] .dawn-title {transform:translateY(-50%) scale(.76);transform-origin:left center;left:0}
+ html[data-theme=ukiyo] [data-section=home] .home-main {gap:18px}
+ html[data-theme=ukiyo] [data-section=home] .ledger-row {padding:10px 2px}
+}
+/* No project activity: a writing desk beside the landscape. */
+.dawn-links {display:none}
+@media (min-width:861px) {
+  html[data-theme=ukiyo] .app-shell[data-section=home]:has(.home-grid[data-quiet]) {
+
+    --sky:clamp(230px,36vh,380px);
+    background:var(--sunrise) right 45% / cover no-repeat fixed,var(--paper);
+  }
+  html[data-theme=ukiyo] [data-section=home]:has(.home-grid[data-quiet])::before,
+  html[data-theme=ukiyo] [data-section=home]:has(.home-grid[data-quiet])::after {content:none}
+  html[data-theme=ukiyo] [data-section=home]:has(.home-grid[data-quiet]) .main-area {padding-bottom:32px}
+  html[data-theme=ukiyo] [data-section=home]:has(.home-grid[data-quiet]) .page-heading {width:min(66%,660px);padding-top:58px;background:radial-gradient(ellipse at 38% 60%,#fff0cc 8%,#f9e9c8eb 32%,transparent 70%)}
+  html[data-theme=ukiyo] [data-section=home]:has(.home-grid[data-quiet]) .heading-copy,
+  html[data-theme=ukiyo] [data-section=home] .home-grid[data-quiet] :is(.home-main,.side-block:not(.personal-todos),.side-note-top) {display:none}
+  html[data-theme=ukiyo] [data-section=home] .home-grid[data-quiet] {
+    display:block;width:min(100%,clamp(480px,42vw,640px));padding:22px 28px 13px;
+    background:linear-gradient(112deg,#fff7e2fa,#f8edd3f5);border-block:3px double #58452e;
+    box-shadow:0 6px 20px #2c231c29;
+  }
+  html[data-theme=ukiyo] [data-section=home] .home-grid[data-quiet] .home-side {padding:0;border:0;gap:12px}
+  html[data-theme=ukiyo] [data-section=home] .home-grid[data-quiet] .personal-todo-form {margin-top:15px}
+  html[data-theme=ukiyo] [data-section=home] .home-grid[data-quiet] .dawn-links {display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line-strong);padding-top:8px}
+  .dawn-links a {min-height:36px}
+}
+
+@media (min-width:861px) and (max-width:1140px), (min-width:861px) and (max-aspect-ratio: 4/3) {
+  html[data-theme=ukiyo] .app-shell[data-section=home]:has(.home-grid[data-quiet]) {--sky:clamp(270px,49vh,560px)}
+}

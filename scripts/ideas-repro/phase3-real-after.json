@@ -1,0 +1,20 @@
+{
+  "source": "Verbatim result fields from completed shell sh_1f2fa9ee6001c5yqW24xlLZ6LQ; retained separately because the first real run used the earlier shared output filename.",
+  "command": "$env:PHASE3_REAL_AI='1'; node scripts/ideas-repro/phase3-browser.cjs",
+  "upstream": "real",
+  "stdout": [
+    "PASS 发散: 8 ghosts, unchanged GET before acceptance, per-item persisted, one AI undo restores all",
+    "PASS 完善: 6 ghosts, unchanged GET before acceptance, per-item persisted, one AI undo restores all"
+  ],
+  "results": [
+    { "name": "P0-2 blank drag preview/cancel/atomic save/offline retry", "result": "PASS" },
+    { "name": "P0-3 existing-node connection auto relation Enter/Escape", "result": "PASS" },
+    { "name": "P0-4 handle ±10px hit zone", "result": "PASS" },
+    { "name": "P0-5 focus only changes visual weight", "result": "PASS" },
+    { "name": "P0-1 root anchor, branch isolation, grayscale tree/link", "result": "PASS" },
+    { "name": "P1-1/P1-2 suggestions + per-item cumulative undo (REAL upstream)", "result": "PASS" }
+  ],
+  "exitCode": 1,
+  "cleanupError": "EPERM removing C:\\Users\\h5xwa\\AppData\\Local\\Temp\\opencode\\ideas-phase3-EBJb6o",
+  "cleanupResolution": "Directory subsequently removed using PowerShell; cleanup fallback added and mock full rerun exited 0."
+}

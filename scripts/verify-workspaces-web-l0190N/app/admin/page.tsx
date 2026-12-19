@@ -1,0 +1,14 @@
+import { redirect } from "next/navigation";
+import { getCurrentUser } from "../../lib/auth";
+import { listAdminInvites, listAdminOverview, listAdminUsers } from "../../lib/admin";
+import { adminCreateInviteAction, adminInviteAction, adminPasswordAction, adminUserAction } from "./actions";
+import { InviteForm } from "./invite-form";
+
+export default async function AdminPage() {
+  const user = await getCurrentUser();
+  if (!user) redirect("/login?next=/admin");
+  if (user.role !== "admin") redirect("/");
+  const users = listAdminUsers(user.id), invites = listAdminInvites(user.id), overview = listAdminOverview(user.id);
+  const voidAction = (action: (formData: FormData) => Promise<unknown>) => action as unknown as (formData: FormData) => void | Promise<void>;
+  return <main className="admin-page"><header className="admin-header"><a href="/" className="back-link">返回工作台</a><h1>管理员控制台</h1></header><section className="admin-grid"><section className="panel"><h2>成员管理</h2>{users.map((item) => <article className="admin-row" key={item.id}><div><strong>{item.username}</strong><small>{item.role} · {item.disabledAt ? "已停用" : "正常"}</small></div><form action={voidAction(adminUserAction)}><input type="hidden" name="userId" value={item.id}/><input type="hidden" name="action" value={item.disabledAt ? "reactivate" : "disable"}/><button className="secondary-button">{item.disabledAt ? "恢复" : "停用"}</button></form><form action={voidAction(adminUserAction)}><input type="hidden" name="userId" value={item.id}/><input type="hidden" name="action" value="role"/><input type="hidden" name="role" value={item.role === "admin" ? "member" : "admin"}/><button className="secondary-button">{item.role === "admin" ? "撤销管理员" : "设为管理员"}</button></form><form action={voidAction(adminPasswordAction)}><input type="hidden" name="userId" value={item.id}/><input name="password" required minLength={10} placeholder="新密码"/><button className="secondary-button">重置密码</button></form></article>)}</section><section className="panel"><h2>邀请码</h2><InviteForm/>{invites.map((invite) => <article className="admin-row" key={invite.id}><span>{invite.label || "未命名"} · {invite.role} · {invite.usedBy ? "已使用/撤销" : "可用"}</span>{!invite.usedBy && <form action={voidAction(adminInviteAction)}><input type="hidden" name="inviteId" value={invite.id}/><button className="secondary-button">撤销</button></form>}</article>)}<p className="muted-copy">新邀请码只在创建请求结果中返回一次；也可使用 `npm run db:invite` 创建。</p></section><section className="panel"><h2>项目概览</h2>{overview.projects.map((project) => <p key={project.id}><a href={`/projects/${project.id}`}>{project.name}</a> · {project.status}</p>)}</section><section className="panel"><h2>审核快捷入口</h2><p>项目内容：{overview.content.length} 条 · 审计记录：{overview.audits.length} 条</p><a className="secondary-button" href="/forum">论坛内容</a> <a className="secondary-button" href="/community">社区内容</a></section></section></main>;
+}

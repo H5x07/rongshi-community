@@ -1,0 +1,109 @@
+.idea-ai-bar { display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px 12px; margin-bottom: 10px; border: 1px dashed var(--edge-ai); border-radius: 4px; background: var(--paper); color: var(--slate); }
+.idea-ai-badge { pointer-events: all; min-width: 28px; min-height: 28px; border: 1px dashed var(--slate); border-radius: 4px; background: var(--sheet); color: var(--slate); font-weight: 700; cursor: pointer; }
+.idea-ai-edge-label { position: absolute; pointer-events: all; z-index: 1002; }
+.idea-ai-ghost { opacity: .6; border-style: dashed; border-color: var(--edge-ai); cursor: pointer; position: relative; text-align: left; font: inherit; }
+.idea-ai-ghost .idea-node-kind { display: block; }
+.idea-ai-ghost .idea-node-body { display: block; }
+.idea-ai-tag { position: absolute; right: 6px; top: 6px; color: var(--slate); font-size: 12px; }
+.idea-ai-preview { opacity: .6; transition: transform 220ms var(--ease), opacity 160ms var(--ease); }
+.idea-ai-card { position: absolute; z-index: 8; top: 12px; right: 12px; width: min(320px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow-y: auto; padding: 16px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--sheet); color: var(--ink); box-shadow: var(--shadow-pop); animation: idea-ai-appear 160ms var(--ease); }
+.idea-ai-card p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.idea-ai-card input, .idea-ai-card textarea { width: 100%; border: 1px solid var(--line-strong); border-radius: 4px; padding: 8px; background: var(--paper); color: var(--ink); }
+.idea-ai-card textarea { min-height: 100px; }
+.idea-ai-card-actions, .idea-ai-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.idea-canvas:has(.idea-ai-card) { position: relative; }
+.idea-ai-score { display: grid; gap: 4px; min-width: 0; }
+.idea-ai-score label { display: flex; justify-content: space-between; }
+.idea-ai-score meter { width: 100%; height: 12px; accent-color: var(--slate); }
+.idea-ai-score meter::-webkit-meter-bar { background: var(--paper-deep); border: 0; border-radius: 4px; }
+.idea-ai-score meter::-webkit-meter-optimum-value { background: var(--slate); }
+.idea-ai-verdict { justify-self: start; border: 1px solid var(--slate); border-radius: 4px; padding: 3px 8px; color: var(--slate); }
+.idea-ai-tabs button[aria-pressed=true] { color: var(--seal); border-bottom: 1px solid var(--seal); }
+.idea-ai-document-group > h4 { margin: 16px 0 0; padding-bottom: 8px; border-bottom: 1.5px solid var(--rule); font-family: var(--font-serif); }
+.idea-ai-document-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.idea-ai-document-row time { font-size: 13px; }
+.idea-ai-document-row > button[aria-expanded=true] { color: var(--seal); }
+.idea-ai-document-content { width: 100%; min-width: 0; }
+.idea-ai-document { max-height: 360px; overflow-y: auto; overflow-wrap: anywhere; min-width: 0; border-top: 1px solid var(--line); padding-top: 10px; animation: idea-ai-appear 160ms var(--ease); }
+.idea-ai-document h4 { margin: 12px 0 6px; font-family: var(--font-serif); }
+.idea-assistant .idea-ai-document p { margin: 8px 0; white-space: pre-wrap; }
+.idea-ai-document ul, .idea-ai-document ol { padding-left: 22px; }
+.idea-ai-status { color: var(--slate); overflow-wrap: anywhere; }
+.idea-preview-workspace { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; align-content: start; }
+.idea-preview-workspace.has-suggestions { grid-template-columns: minmax(0, 1fr) 310px; gap: 12px; }
+.idea-suggestions { min-width: 0; max-height: 680px; display: flex; flex-direction: column; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--sheet); color: var(--ink); overflow: hidden; }
+.idea-suggestions header, .idea-suggestions footer, .idea-suggestions-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px; }
+.idea-suggestions header { justify-content: space-between; border-bottom: 1px solid var(--line); }
+.idea-suggestions footer { border-top: 1px solid var(--line); }
+.idea-suggestions-list { overflow-y: auto; min-height: 0; overscroll-behavior: contain; }
+.idea-suggestion-row { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; padding: 14px 12px; border-top: 1px solid var(--line); cursor: pointer; }
+.idea-suggestion-row:hover, .idea-suggestion-row:focus-within { background: var(--paper-deep); }
+.idea-suggestion-row input[type=checkbox] { margin: 4px 0; accent-color: var(--slate); }
+.idea-suggestion-content { min-width: 0; overflow-wrap: anywhere; }
+.idea-suggestion-content p { margin: 6px 0 0; font-size: 12px; white-space: pre-wrap; }
+.idea-suggestion-content input { width: 100%; padding: 6px; border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink); }
+.idea-suggestion-kind { display: inline-block; padding: 1px 5px; margin-right: 6px; border: 1px solid currentColor; border-radius: 4px; font-size: 11px; background: transparent; }
+.idea-suggestion-kind.idea-node-question { color: var(--slate); }
+.idea-suggestion-kind.idea-node-risk { color: var(--danger); }
+.idea-suggestion-kind.idea-node-resource { color: var(--ochre); }
+.idea-suggestion-kind.idea-node-task { color: var(--leaf); }
+.idea-suggestion-kind.idea-node-note { color: var(--muted); }
+.idea-suggestion-body { border: 0; background: transparent; color: inherit; padding: 0; font: inherit; text-align: left; cursor: text; white-space: pre-wrap; }
+.idea-suggestion-body:focus-visible { outline: 2px solid var(--slate); outline-offset: 3px; }
+.idea-ai-highlighted .idea-ai-ghost { opacity: 1; outline: 3px solid var(--edge-ai); outline-offset: 4px; box-shadow: var(--shadow-pop); }
+.idea-ai-unchecked .idea-ai-ghost { opacity: .4; }
+.idea-node .react-flow__handle { width: 28px; height: 28px; min-width: 28px; min-height: 28px; border: 0; border-radius: 50%; opacity: 0; background: transparent; touch-action: none; }
+.idea-node .react-flow__handle::after { content: ""; pointer-events: none; position: absolute; inset: 10px; border: 1px solid var(--node-sheet); border-radius: 50%; background: var(--ink); }
+.idea-node:hover .react-flow__handle, .idea-node:focus-within .react-flow__handle, .idea-node-selected .react-flow__handle, .idea-is-connecting .idea-node .react-flow__handle { opacity: 1; }
+.idea-node-root { border-width: 3px; border-style: double; }
+.idea-root-mark { font-weight: 800; color: var(--ink); }
+.idea-focus-muted { opacity: .2; }
+.idea-edge-label { z-index: 1002; }
+.idea-canvas { position: relative; }
+.idea-connection-editor { position: absolute; z-index: 1003; display: grid; gap: 8px; width: min(280px, calc(100% - 8px)); padding: 12px; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--sheet); box-shadow: var(--shadow-pop); }
+.idea-connection-editor label { display: grid; gap: 4px; }
+.idea-connection-editor input { min-width: 0; width: 100%; padding: 6px; border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink); }
+/* Touch: dragging a node used to grab an always-visible 28px handle and start
+   a connection. Handles are now inert until the node is selected. */
+@media (hover: none) {
+  .idea-node .react-flow__handle { width: 20px; height: 20px; min-width: 20px; min-height: 20px; opacity: 0; pointer-events: none; }
+  .idea-node .react-flow__handle::after { inset: 5px; }
+  .idea-node-selected .react-flow__handle, .idea-is-connecting .idea-node .react-flow__handle { opacity: 1; pointer-events: auto; }
+}
+.idea-suggestion-row.is-single { grid-template-columns: minmax(0, 1fr); }
+.idea-review-group { margin: 8px 12px; }
+.idea-suggestion-content label { display: block; margin-top: 10px; }
+.idea-assistant input { min-width: 0; max-width: 100%; }
+.idea-suggestion-row.is-unchecked .idea-suggestion-content { opacity: .6; }
+@media (max-width: 1200px) {
+  .idea-preview-workspace.has-suggestions { grid-template-columns: minmax(0, 1fr); }
+  .idea-suggestions { max-height: 360px; }
+}
+@keyframes idea-ai-appear { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .idea-ai-preview { transition: none; } .idea-ai-card, .idea-ai-document { animation: none; } }
+.idea-node-settings { display: grid; gap: 10px; border: 0; padding: 0; min-width: 0; }
+.idea-node-settings label { display: grid; gap: 4px; min-width: 0; }
+.idea-node .idea-node-body, .idea-node textarea { font-size: inherit; color: inherit; }
+.idea-node .idea-node-fold, .idea-node .idea-node-kind { color: inherit; }
+.idea-node { min-height: 72px; max-width: 420px; }
+.idea-toolbar-font { display: none; }
+.idea-toolbar-font input[type=range] { width: 90px; }
+.idea-document-picker { border: 1px solid var(--line-strong); border-radius: 4px; background: var(--paper); padding: 8px 10px; }
+.idea-document-kinds { display: flex; flex-wrap: wrap; gap: 6px 14px; border: 0; padding: 0; margin: 0; }
+.idea-document-kinds legend { font-size: 13px; color: var(--ink-2); padding: 0; margin-bottom: 4px; }
+.idea-document-kinds label { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
+.idea-document-picker summary { cursor: pointer; color: var(--ink-2); }
+.idea-document-picker-actions { display: flex; gap: 8px; margin: 8px 0; }
+.idea-document-picker ul { list-style: none; margin: 0; padding: 0; max-height: 220px; overflow-y: auto; display: grid; gap: 6px; }
+.idea-document-picker li label { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 8px; align-items: start; font-size: 13px; }
+.idea-document-picker li span { overflow-wrap: anywhere; }
+.idea-document-picker p.muted-copy { margin: 8px 0 0; }
+@media (max-width: 900px) {
+  .idea-toolbar-font { display: inline-flex; }
+  .idea-node-settings label[data-setting=font] { display: none; }
+}
+.idea-ferment-scroll .idea-ferment { width: auto; max-width: none; }
+@media (max-width: 600px) {
+  .idea-canvas .react-flow__minimap { width: 90px; height: 60px; right: 4px; bottom: 16px; margin: 4px; }
+  .idea-canvas .react-flow__minimap svg { width: 90px; height: 60px; }
+}

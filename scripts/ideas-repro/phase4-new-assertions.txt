@@ -1,0 +1,9 @@
+$ npx tsx scripts/ideas-repro/phase4-verify.ts
+PASS phase4 four kinds; 立项建议 title; original fields; persisted versions 1 -> 2 per kind; GET includes intro
+PASS phase4 all 10 prohibited intro terms -> HTTP 400 exact message; no document writes; failed audit
+PASS phase4 missing/empty/whitespace/oversized intro -> HTTP 400; no document writes
+PASS phase4 legacy missing/empty fields remain 422; charter/prd titles clip=200 and all legacy bodies clip=10000; intro exact Unicode limits accepted
+PASS phase4 promote documents-only and project+documents both persist all four kinds
+Phase4 verification passed (isolated migrated SQLite; local mock; no real model)
+
+EXIT 0

@@ -1,0 +1,15 @@
+{
+  "changed": [
+    "app/ideas/ferment/placement.ts",
+    "lib/ai-actions.ts",
+    "lib/ideas.ts",
+    "scripts/ideas-repro/phase4-assertions.ts",
+    "scripts/ideas-repro/revision-ui.ts",
+    "scripts/verify-ai-actions.ts",
+    "scripts/verify-ideas.ts",
+    "tsconfig.tsbuildinfo"
+  ],
+  "unexpected": [],
+  "additionalRegressionFixture": "scripts/ideas-repro/phase4-assertions.ts",
+  "note": "Supporting fixture imported by verify-ai-actions; source-literal positive/negative regression independently passed."
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "file": "page-1280x900.png",
+    "state": null,
+    "size": "1280x900",
+    "zoom": 1,
+    "issues": [
+      "加载错误：Failed to load resource: the server responded with a status of 500 (Internal Server Error) http://127.0.0.1:3000/login",
+      "加载错误：Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:3000/favicon.ico"
+    ]
+  },
+  {
+    "file": "page-390x844.png",
+    "state": null,
+    "size": "390x844",
+    "zoom": 1,
+    "issues": [
+      "加载错误：Failed to load resource: the server responded with a status of 500 (Internal Server Error) http://127.0.0.1:3000/login"
+    ]
+  }
+]

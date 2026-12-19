@@ -1,0 +1,14 @@
+$ npx tsx scripts/verify-ai-actions.ts
+PASS phase4 four kinds; 立项建议 title; original fields; persisted versions 1 -> 2 per kind; GET includes intro
+PASS phase4 all 10 prohibited intro terms -> HTTP 400 exact message; no document writes; failed audit
+PASS phase4 missing/empty/whitespace/oversized intro -> HTTP 400; no document writes
+PASS phase4 legacy missing/empty fields remain 422; charter/prd titles clip=200 and all legacy bodies clip=10000; intro exact Unicode limits accepted
+PASS phase4 promote documents-only and project+documents both persist all four kinds
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+400 !== 200
+
+    at main (D:\my work\代码\rongshi-community\scripts\verify-ai-actions.ts:121:65)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+EXIT 1

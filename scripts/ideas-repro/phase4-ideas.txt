@@ -1,0 +1,20 @@
+$ npx tsx scripts/verify-ideas.ts
+PASS H1 metadata/promote omit version and leave graph version unchanged; stale client HTTP 409 preserves B's node
+PASS H2 409 draft round-trip restores text/graph and original baseVersion; retry 409 retains local draft
+PASS M4 team admin graph/metadata/promote allowed; member writes denied; admin private read/write HTTP 404
+PASS M2 shared limits block additions; server rejects growth; legacy 501-node/2001-edge graph permits text edits and deletion
+PASS create idea + root; private reads hidden; non-owner writes rejected
+PASS add 8 nodes + 3 edges; refresh preserves text, coordinates, endpoints and lastTouchedAt
+PASS stale graph version returns 409; another tab's saved nodes remain intact
+PASS self-loop, foreign row injection and tree cycle rejected; transaction leaves graph unchanged
+PASS diff-upsert, removed rows, collapsed state, raw-text preservation and repeated saves
+PASS team read-only; fermentation note and query
+PASS promote: draft/member project, owner membership, history, BFS stages (0/current), backlink, idempotency and existing project helpers
+PASS missing AI_CONFIG_SECRET: save endpoint returns HTTP 503; no credential stored
+PASS AES-256-GCM round-trip, random IV, authentication tag tampering and wrong master secret
+PASS M1 test action: missing secret 503, user isolation, ping/max_tokens=1, timeout signal, HTTP mappings, persisted results and no key echo (mock upstream)
+PASS credentials CRUD, blank-key preservation, per-user isolation, single default, deletion fallback and ciphertext-free HTTP JSON
+PASS private graph HTTP 404 and cross-origin mutation HTTP 403
+ideas verification passed (isolated migrated SQLite; no LLM requests)
+
+EXIT 0

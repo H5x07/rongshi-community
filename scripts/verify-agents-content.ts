@@ -1,0 +1,142 @@
+import assert from "node:assert/strict";
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { eq } from "drizzle-orm";
+import { migrate } from "drizzle-orm/better-sqlite3/migrator";
+
+async function main() {
+  const dir = mkdtempSync(join(tmpdir(), "rongshi-agent-content-"));
+  const original = process.env.DATABASE_URL;
+  process.env.DATABASE_URL = join(dir, "content.sqlite");
+  let close: (() => void) | undefined;
+  try {
+    const { db } = await import("../lib/db");
+    close = () => db.$client.close();
+    assert.equal(db.$client.name, process.env.DATABASE_URL);
+    migrate(db, { migrationsFolder: "./drizzle" });
+    db.$client.pragma("foreign_keys = ON");
+    const s = await import("../lib/db/schema");
+    const { contentTools } = await import("../lib/agents/content");
+    const now = new Date(), times = { createdAt: now, updatedAt: now };
+    const [owner, member, admin] = ["owner", "member", "admin"].map(username => db.insert(s.users).values({ username, role: username === "admin" ? "admin" : "member", passwordHash: "fixture", ...times }).returning().get().id);
+    const tested = new Set<string>();
+    function run(name: string, args: Record<string, unknown> = {}, u = owner) {
+      const result = contentTools[name].run(u, args);
+      tested.add(name);
+      return result as any;
+    }
+    for (const [name, t] of Object.entries(contentTools)) {
+      assert.equal(t.scope.split(":")[0], name.split(".")[0]);
+      assert.equal(t.inputSchema.additionalProperties, false);
+      if (/^(community|projects):write$/.test(t.scope)) assert.equal(t.publicWrite, true);
+      assert.throws(() => t.run(owner, { userId: admin }));
+    }
+    assert.throws(() => run("community.getPost", { postId: "1" }));
+    assert.throws(() => run("community.search", { limit: 101 }));
+    const title = "样例", body = "原文";
+    const { id: postId } = run("community.createPost", { title, body, tags: "测试,内容" });
+    assert.equal(run("community.search", { q: "内容" })[0].id, postId);
+    const readPost = () => run("community.getPost", { postId });
+    const edit = { postId, title, body: "新版", expectedVersion: readPost().version };
+    assert.throws(() => run("community.editPost", edit, admin));
+    assert.equal(run("community.editPost", edit).id, postId);
+    assert.throws(() => run("community.editPost", edit));
+    const { id: commentId } = run("community.createComment", { postId, body }, member);
+    const comment = { postId, commentId, body: "评论修订", expectedVersion: readPost().comments[0].version };
+    assert.throws(() => run("community.editComment", comment));
+    assert.equal(run("community.editComment", comment, member).id, commentId);
+    assert.equal(readPost().comments[0].body, comment.body);
+    const otherPost = run("community.createPost", { title, body });
+    assert.throws(() => run("community.createComment", { postId: otherPost.id, parentId: commentId, body }));
+    db.update(s.forumPosts).set({ status: "hidden" }).where(eq(s.forumPosts.id, postId)).run();
+    assert.throws(readPost);
+    assert.equal(run("community.search").length, 1);
+    const suggestion = run("community.createSuggestion", { type: "bug", title, body });
+    assert.equal(run("community.listSuggestions")[0].id, suggestion.id);
+    db.update(s.communityEntries).set({ status: "planned", adminNote: "内部评估" }).where(eq(s.communityEntries.id, suggestion.id)).run();
+    assert.equal(run("community.listSuggestions").length, 0);
+    db.update(s.communityEntries).set({ status: "discussion" }).where(eq(s.communityEntries.id, suggestion.id)).run();
+
+    const seed = run("ideas.create", { title }), ideaId = seed.id;
+    assert.equal(run("ideas.list", {}, member).length, 0);
+    assert.throws(() => run("ideas.get", { ideaId }, admin));
+    const rename = { ideaId, expectedVersion: seed.metadataVersion, title: "重命名" };
+    run("ideas.edit", rename);
+    assert.throws(() => run("ideas.edit", rename));
+    const add = { ideaId, body, expectedVersion: seed.version };
+    const node = run("ideas.addNode", add);
+    assert.throws(() => run("ideas.addNode", add));
+    const updated = run("ideas.editNode", { ...add, expectedVersion: node.version, nodeId: node.id, body: "新节点", x: 42 });
+    const source = Number(seed.graph.nodes[0].id);
+    const edgeArgs = { ideaId, expectedVersion: updated.version, source, target: node.id, kind: "tree" };
+    assert.throws(() => run("ideas.addEdge", { ...edgeArgs, target: 9999 }));
+    const edge = run("ideas.addEdge", edgeArgs);
+    assert.throws(() => run("ideas.addEdge", { ...edgeArgs, source: node.id, target: source, expectedVersion: edge.version }));
+    run("ideas.editEdge", { ideaId, expectedVersion: edge.version, edgeId: edge.id, label: "连接" });
+    const graph = run("ideas.get", { ideaId }).graph;
+    assert.equal(graph.edges[0].label, "连接");
+    assert.equal(graph.nodes[1].x, 42);
+    const doc = { ideaId, kind: "charter", bodyMd: body, title, expectedVersion: 0 };
+    const created = run("ideas.createDocument", doc);
+    assert.throws(() => run("ideas.createDocument", doc));
+    assert.equal(run("ideas.listDocuments", { ideaId })[0].id, created.id);
+    db.update(s.ideas).set({ visibility: "team" }).where(eq(s.ideas.id, ideaId)).run();
+    const shared = run("ideas.get", { ideaId }, member);
+    assert.throws(() => run("ideas.addNode", { ...add, expectedVersion: shared.version }, member));
+    db.update(s.ideas).set({ status: "archived" }).where(eq(s.ideas.id, ideaId)).run();
+    assert.throws(() => run("ideas.addNode", { ...add, expectedVersion: shared.version }));
+
+    const { id: projectId } = run("projects.create", { name: title, detail: body });
+    const project = () => run("projects.get", { projectId });
+    assert.equal(run("projects.list")[0].id, projectId);
+    assert.throws(() => run("projects.get", { projectId }, admin));
+    db.insert(s.projectMembers).values({ projectId, userId: member, joinedAt: now, ...times }).run();
+    const [p, t] = project().stages[0].modules;
+    assert.equal(p.status, "pending");
+    assert.equal(p.proposals, undefined);
+    const proposal = { projectId, moduleId: p.id, title, body };
+    assert.throws(() => run("projects.createProposal", proposal));
+    db.update(s.projectModules).set({ runtimeStatus: "active" }).where(eq(s.projectModules.id, p.id)).run();
+    const proposalId = run("projects.createProposal", proposal, member).id;
+    assert.equal(project().stages[0].modules[0].proposals[0].id, proposalId);
+    db.update(s.projectModules).set({ runtimeStatus: "completed" }).where(eq(s.projectModules.id, p.id)).run();
+    db.update(s.projectModules).set({ runtimeStatus: "active" }).where(eq(s.projectModules.id, t.id)).run();
+    const task = { projectId, moduleId: t.id, title };
+    assert.throws(() => run("projects.createTask", task, member));
+    assert.throws(() => run("projects.createTask", { ...task, dueDate: "2026-02-30" }));
+    const taskId = run("projects.createTask", task).id;
+    const progress = { projectId, moduleId: t.id, taskId, body };
+    assert.throws(() => run("projects.createProgress", progress, member));
+    assert.throws(() => run("projects.createProgress", { ...progress, projectId: projectId + 1 }));
+    const updateId = run("projects.createProgress", progress).id;
+    const taskRow = project().stages[0].modules[1].tasks[0];
+    assert.equal(taskRow.id, taskId);
+    assert.equal(taskRow.updates[0].id, updateId);
+    assert.throws(() => run("projects.createDocument", { projectId, title, body }, member));
+    const announcement = run("projects.createDocument", { projectId, title, body });
+    assert.equal(project().announcements[0].id, announcement.id);
+    db.update(s.projects).set({ deletedAt: now }).where(eq(s.projects.id, projectId)).run();
+    assert.throws(project);
+    assert.throws(() => run("projects.createDocument", { projectId, title, body }));
+
+    const { id: todoId } = run("todos.create", { title });
+    assert.equal(run("todos.list", {}, member).length, 0);
+    assert.throws(() => run("todos.complete", { todoId }, member));
+    assert.equal(run("todos.complete", { todoId }).completed, true);
+    db.update(s.users).set({ disabledAt: now }).where(eq(s.users.id, owner)).run();
+    assert.throws(() => run("todos.list"));
+    assert.throws(() => run("community.createPost", { title, body, unexpected: "nope" }));
+    assert.throws(() => run("community.createPost", { title: " ", body }));
+    assert.throws(() => run("community.createPost", { title, body, tags: "a,b,c,d,e,f,g,h,i" }));
+    assert.throws(() => run("todos.list"));
+    assert.deepEqual([...tested].sort(), Object.keys(contentTools).sort());
+    assert.deepEqual(db.$client.pragma("foreign_key_check"), []);
+    console.log(`PASS: ${tested.size} content tools; isolated migrated SQLite; foreign_key_check clean`);
+  } finally {
+    close?.();
+    if (original === undefined) delete process.env.DATABASE_URL; else process.env.DATABASE_URL = original;
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+main().catch(error => { console.error(error); process.exitCode = 1; });

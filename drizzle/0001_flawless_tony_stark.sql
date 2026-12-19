@@ -1,0 +1,1 @@
+ALTER TABLE `invite_codes` ADD `role` text DEFAULT 'member' NOT NULL;

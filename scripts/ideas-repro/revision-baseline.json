@@ -1,0 +1,262 @@
+[
+  {
+    "path": "app\\ideas\\[id]\\canvas.tsx",
+    "sha256": "C50329D890391808A4E720434B52B688F9EADFEC043C620BADF6F1879D582C5F",
+    "modifiedUtc": "2026-11-19T10:48:27.5252526Z"
+  },
+  {
+    "path": "app\\ideas\\[id]\\data\\route.ts",
+    "sha256": "4DF3BC5DC1C5AE8BA24A0AEF26859A9A57D3384E19C4D5251BEE309262A685C1",
+    "modifiedUtc": "2026-11-18T13:09:47.5997031Z"
+  },
+  {
+    "path": "app\\ideas\\[id]\\page.tsx",
+    "sha256": "31C3CA0E7CE68CC85429E2D94360566B21C077B87A4985E54B455D16CD5BD616",
+    "modifiedUtc": "2026-11-18T08:59:01.0336197Z"
+  },
+  {
+    "path": "app\\ideas\\ferment\\page.tsx",
+    "sha256": "9216FAD150EBA80CC89385B4905322FC0B1BC4A9EBD9972BEFBC65D910FA477A",
+    "modifiedUtc": "2026-11-18T08:46:10.6262985Z"
+  },
+  {
+    "path": "app\\ideas\\graph-shared.ts",
+    "sha256": "FC3651051F5E77693F48C1CC6CCF8BAF3D6DA8A651E02B5C69E2AB5FCD142CB0",
+    "modifiedUtc": "2026-11-18T08:59:01.0288854Z"
+  },
+  {
+    "path": "app\\ideas\\http.ts",
+    "sha256": "D6C54D87834C5632C0E0119B48942C4C84309066BE330171A1A7CD52409380D9",
+    "modifiedUtc": "2026-11-18T08:21:27.4343077Z"
+  },
+  {
+    "path": "app\\ideas\\ideas-ai.css",
+    "sha256": "B6588C7D65D8446C31A62C6FDBD305DC318D5C3D08E5BD3A6A0C4E90523230E3",
+    "modifiedUtc": "2026-11-19T09:34:39.9720231Z"
+  },
+  {
+    "path": "app\\ideas\\layout.tsx",
+    "sha256": "AEC3471385EA5C41A366B67E24AFAE3F4B788F973BC74A0C834C9A1F2054568E",
+    "modifiedUtc": "2026-11-18T12:37:42.6058966Z"
+  },
+  {
+    "path": "app\\ideas\\new\\actions.ts",
+    "sha256": "57CACAC21C1EC27F733A328420B55FA1D0672472AE1E55DC42725F3EF1766429",
+    "modifiedUtc": "2026-11-18T08:21:27.4443159Z"
+  },
+  {
+    "path": "app\\ideas\\new\\page.tsx",
+    "sha256": "7AFC278EE53267B3F0DFAFC8E31C81D2AA3C5C2A8213DF17D55AB3464604C88C",
+    "modifiedUtc": "2026-11-18T08:21:27.4466013Z"
+  },
+  {
+    "path": "app\\ideas\\page.tsx",
+    "sha256": "1661309DA82DD9FC1579C386160D39A5D7910E5C9AB730CCE59F585BD56A615A",
+    "modifiedUtc": "2026-11-19T01:46:05.7781360Z"
+  },
+  {
+    "path": "app\\ideas\\suggestions.ts",
+    "sha256": "6D234772E376D36A883890EFF9ED1A050F54E497688906084134751FD96D351D",
+    "modifiedUtc": "2026-11-19T10:40:29.7548568Z"
+  },
+  {
+    "path": "DESIGN.md",
+    "sha256": "6A24805A12DDB3E5DC54F47580907CB0E12518191CBF574A73D7061697859C81",
+    "modifiedUtc": "2026-11-01T14:04:21.7549138Z"
+  },
+  {
+    "path": "drizzle\\0000_fearless_morph.sql",
+    "sha256": "D673A528C5D86716F99B2798E886F55B1C43D62692BB3B09264ED97AD522B8E3",
+    "modifiedUtc": "2026-10-25T13:54:21.7988162Z"
+  },
+  {
+    "path": "drizzle\\0001_flawless_tony_stark.sql",
+    "sha256": "01FD5284C1D730FE96D06433B0A3DDC8E108A7DEEC16AA4E656F26B793E7943D",
+    "modifiedUtc": "2026-10-25T14:01:12.3093030Z"
+  },
+  {
+    "path": "drizzle\\0002_typical_elektra.sql",
+    "sha256": "5152A5279B9149002376C504832087D007FECE5C56067CAF63C4236A5CC13D93",
+    "modifiedUtc": "2026-10-25T15:02:52.8261240Z"
+  },
+  {
+    "path": "drizzle\\0003_bent_omega_flight.sql",
+    "sha256": "988D40DDA9D3B3548399AFE32A31E7B908D50B7D52DCFE8B9BCC6162DD93886B",
+    "modifiedUtc": "2026-10-25T16:28:54.6699518Z"
+  },
+  {
+    "path": "drizzle\\0004_lazy_photon.sql",
+    "sha256": "9076F98F4D803E74BCF0EDE3D713E9443B4224AF86A0391BA59F309DC614F1D3",
+    "modifiedUtc": "2026-10-25T16:46:12.7013254Z"
+  },
+  {
+    "path": "drizzle\\0005_powerful_grim_reaper.sql",
+    "sha256": "8C5455E6396C0EE985E2013F67BDEB8E429352BD42DAD8A93F2D4685E0743062",
+    "modifiedUtc": "2026-10-26T04:56:34.6374242Z"
+  },
+  {
+    "path": "drizzle\\0006_pale_franklin_richards.sql",
+    "sha256": "5B035A540C8C5EDCF81267B066D0D4847365E61AA37FA3518DF5C7BAE2C586C3",
+    "modifiedUtc": "2026-10-26T05:31:02.3473619Z"
+  },
+  {
+    "path": "drizzle\\0007_lively_lady_vermin.sql",
+    "sha256": "3A553B6D6FC9477587A62306916666BD5E99F48BD58FAA34D666D720AE1B5E2E",
+    "modifiedUtc": "2026-10-26T06:11:29.5805802Z"
+  },
+  {
+    "path": "drizzle\\0008_needy_gorilla_man.sql",
+    "sha256": "2D0209D1C5A2F3D1FF475705A580268605CB55D3BE521A5AA9243D2CB89D675D",
+    "modifiedUtc": "2026-10-26T09:21:16.0312258Z"
+  },
+  {
+    "path": "drizzle\\0009_outgoing_captain_stacy.sql",
+    "sha256": "A47F5FDEB484D64141236672C40D515D8557C0C5F44124DBA099F92E019448BC",
+    "modifiedUtc": "2026-10-26T09:45:51.9849496Z"
+  },
+  {
+    "path": "drizzle\\0010_windy_colleen_wing.sql",
+    "sha256": "E002AF4CDEB542ACDB219ED55629AC82B1FD1BB47E63281ECC8287C8FD9309A9",
+    "modifiedUtc": "2026-10-26T09:58:24.8259347Z"
+  },
+  {
+    "path": "drizzle\\0011_project_admin.sql",
+    "sha256": "A6EF9EBB8EE8C625109D9E2EA38B98ED71609916FBCDB304B713B60BDC218B2C",
+    "modifiedUtc": "2026-10-26T13:20:48.9069265Z"
+  },
+  {
+    "path": "drizzle\\0012_watery_blue_shield.sql",
+    "sha256": "C92FF930CD2EA9157D6E78D4305A52B5561502CD2AAE951F74EA7FB1EA28BCFC",
+    "modifiedUtc": "2026-10-26T15:45:47.8028330Z"
+  },
+  {
+    "path": "drizzle\\0013_project_event_triggers.sql",
+    "sha256": "2D58545BE83F6A7E3162B9F1DBBF3D083731630BD0E97C99592A43BB53923030",
+    "modifiedUtc": "2026-10-26T15:47:44.6469106Z"
+  },
+  {
+    "path": "drizzle\\0014_project_soft_delete.sql",
+    "sha256": "EB4758D721C33CBA98DE1E4C196A916CF42ABCF8A2EA641A2E8C8DB678900332",
+    "modifiedUtc": "2026-10-27T04:52:04.6953694Z"
+  },
+  {
+    "path": "drizzle\\0015_careless_venom.sql",
+    "sha256": "CDA83174B93739278136191E00F4098B312225F34DD66834585A173E0C05066F",
+    "modifiedUtc": "2026-10-28T03:35:23.4818098Z"
+  },
+  {
+    "path": "drizzle\\0016_last_luke_cage.sql",
+    "sha256": "7A1712DB7A1FE9BC861A7B0601782DE26E70BA0EBAC59988F1CB6C635269FF1F",
+    "modifiedUtc": "2026-11-18T08:22:32.3158513Z"
+  },
+  {
+    "path": "drizzle\\meta\\_journal.json",
+    "sha256": "150A1019D9C6D21CCAF01DD1A4A5E3ADB3A7838F8E6565E24DC71B535A25FC20",
+    "modifiedUtc": "2026-11-18T08:22:32.3148443Z"
+  },
+  {
+    "path": "drizzle\\meta\\0000_snapshot.json",
+    "sha256": "040F74F9F21E771050B3C178046C3B4A9EA5C9105BD96C88311351024C9424F0",
+    "modifiedUtc": "2026-10-25T13:54:21.7981920Z"
+  },
+  {
+    "path": "drizzle\\meta\\0001_snapshot.json",
+    "sha256": "9FC49537A70F7E13749D7733A9076A883C655FBC68E00B1C75DFF2C35A5AFE7D",
+    "modifiedUtc": "2026-10-25T14:01:12.3082885Z"
+  },
+  {
+    "path": "drizzle\\meta\\0002_snapshot.json",
+    "sha256": "C0D8050BA4FC36C3C562EEE47345B3224F35E194278FF591DA1672544D4F1C16",
+    "modifiedUtc": "2026-10-25T15:02:52.8254849Z"
+  },
+  {
+    "path": "drizzle\\meta\\0003_snapshot.json",
+    "sha256": "13C086B57E41EE141512851F3089873E894BAB5B114BD86FCE01769824D75A0F",
+    "modifiedUtc": "2026-10-25T16:28:21.3074394Z"
+  },
+  {
+    "path": "drizzle\\meta\\0004_snapshot.json",
+    "sha256": "2B520933539E37D4A8222CD1EE1BDF52ABEA05C572D6D69566DB294ADB23B53D",
+    "modifiedUtc": "2026-10-25T16:45:24.4433079Z"
+  },
+  {
+    "path": "drizzle\\meta\\0005_snapshot.json",
+    "sha256": "FE437BC340BBF9FEA8612ABFE69DCB87D37F301E3BC9127EAC3E55DC6D08872A",
+    "modifiedUtc": "2026-10-26T04:56:34.6334326Z"
+  },
+  {
+    "path": "drizzle\\meta\\0006_snapshot.json",
+    "sha256": "8BD00B723B4F717BFF6CAD33A4D4EA424F15F5659793EC2B30F11FC7D658FDFC",
+    "modifiedUtc": "2026-10-26T05:31:02.3473619Z"
+  },
+  {
+    "path": "drizzle\\meta\\0007_snapshot.json",
+    "sha256": "C3A40075DE15BFA134924D97D8CF59E718F5D8AD848FA14201DA2D073665224B",
+    "modifiedUtc": "2026-10-26T06:11:29.5795798Z"
+  },
+  {
+    "path": "drizzle\\meta\\0008_snapshot.json",
+    "sha256": "2D42113F9F43963B94A05F276DAA9E9079730B8CFF9F28E89B4EA25384061ECB",
+    "modifiedUtc": "2026-10-26T09:21:16.0312258Z"
+  },
+  {
+    "path": "drizzle\\meta\\0009_snapshot.json",
+    "sha256": "697507BC44E39A4144C303D65DA5792AAC592AB42875329C80DA042BD6236360",
+    "modifiedUtc": "2026-10-26T09:45:51.9849496Z"
+  },
+  {
+    "path": "drizzle\\meta\\0010_snapshot.json",
+    "sha256": "E19182C8CEEEBF18BD2DE7096979408288F05DEC5F10BA5678E19F97D3214993",
+    "modifiedUtc": "2026-10-26T09:58:24.8259347Z"
+  },
+  {
+    "path": "drizzle\\meta\\0012_snapshot.json",
+    "sha256": "A77CDA3989992EF7C93BB9B33F3CCDA24B697E43E627D0EC40951AAB6CF24643",
+    "modifiedUtc": "2026-10-26T15:24:05.2280774Z"
+  },
+  {
+    "path": "drizzle\\meta\\0013_snapshot.json",
+    "sha256": "3DF3EE658E2875F2289E9FC5046B1356BFFD411174FE8900206762EFB23AA3D8",
+    "modifiedUtc": "2026-10-26T15:54:33.3962365Z"
+  },
+  {
+    "path": "drizzle\\meta\\0015_snapshot.json",
+    "sha256": "DCFB6A67D72064EC1F8BA59497FF78C3728C844DA684F62AD697CB7D72A0442A",
+    "modifiedUtc": "2026-10-28T03:33:55.4964984Z"
+  },
+  {
+    "path": "drizzle\\meta\\0016_snapshot.json",
+    "sha256": "59234A770DE01A62CEC97275978F439DFF29F5BA6B33C0908F34D31CEEC8C349",
+    "modifiedUtc": "2026-11-18T08:22:32.3085157Z"
+  },
+  {
+    "path": "lib\\ai-actions.ts",
+    "sha256": "DBC9B9084DFE1BBEA29C33F97C911DF438A0D3B95A9D04F186C1E109BE9789DC",
+    "modifiedUtc": "2026-11-19T10:45:00.8926113Z"
+  },
+  {
+    "path": "lib\\db\\schema.ts",
+    "sha256": "FEF0CEE249D707F37CF7DA775F82A4A91D7A15A3A5395FCAD65CF38E2E4AC88D",
+    "modifiedUtc": "2026-11-19T09:32:58.2563799Z"
+  },
+  {
+    "path": "lib\\ideas.ts",
+    "sha256": "36723757E0310B3C094370569F76C832A8949AA4A523440A432CE477E7145A8C",
+    "modifiedUtc": "2026-11-18T13:09:47.5913528Z"
+  },
+  {
+    "path": "scripts\\verify-ai-actions.ts",
+    "sha256": "4F03D10DB0B0C753BEB1A9AA6EEA6CC17AB81F32836D720C4C26D46DF766DEBF",
+    "modifiedUtc": "2026-11-19T10:46:31.5564879Z"
+  },
+  {
+    "path": "scripts\\verify-ai-ui.ts",
+    "sha256": "D7760AA33D5DC22F7F4116558AE2377EB6A0E5816452BA14C1B85DA6E51E0718",
+    "modifiedUtc": "2026-11-18T17:15:09.7437669Z"
+  },
+  {
+    "path": "scripts\\verify-ideas.ts",
+    "sha256": "53C55D9C78C2C476690C7E5807346291DFFF0D8B89E44F385C1EC96E026E8B11",
+    "modifiedUtc": "2026-11-18T13:20:59.0631187Z"
+  }
+]

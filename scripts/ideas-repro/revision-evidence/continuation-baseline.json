@@ -1,0 +1,212 @@
+[
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\graph-shared.ts",
+    "Mtime": "2026-11-19T11:49:23.8073098Z",
+    "Hash": "D70378A0C4EEB0BF05D17C4763789A94527DC4089317D8256CDF10396301B6C5"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\http.ts",
+    "Mtime": "2026-11-18T08:21:27.4343077Z",
+    "Hash": "D6C54D87834C5632C0E0119B48942C4C84309066BE330171A1A7CD52409380D9"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\ideas-ai.css",
+    "Mtime": "2026-11-19T11:52:35.2720332Z",
+    "Hash": "EB068E015BFB270B4145FB0F1B8CF2F17C60EB6BC51D432449531D41AFD7CB54"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\layout.tsx",
+    "Mtime": "2026-11-18T12:37:42.6058966Z",
+    "Hash": "AEC3471385EA5C41A366B67E24AFAE3F4B788F973BC74A0C834C9A1F2054568E"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\node-style.ts",
+    "Mtime": "2026-11-19T11:49:23.8001518Z",
+    "Hash": "93309C6BB258619505EC207BAD2F0B21453351E854CFA378C28CC41CA4CED553"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\page.tsx",
+    "Mtime": "2026-11-19T01:46:05.7781360Z",
+    "Hash": "1661309DA82DD9FC1579C386160D39A5D7910E5C9AB730CCE59F585BD56A615A"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\suggestions.ts",
+    "Mtime": "2026-11-19T11:57:34.4354648Z",
+    "Hash": "6D5B9667752C4D11FF68C6F990569CEBD572A8A922182987A653D16F73C060ED"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\ferment\\page.tsx",
+    "Mtime": "2026-11-19T11:53:45.4673471Z",
+    "Hash": "759A336AF8D8CDB7DEA3E88CD072ABCD23746A0E51CB4F7BC1CD8A7350DC6539"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\ferment\\placement.ts",
+    "Mtime": "2026-11-19T11:53:45.4633302Z",
+    "Hash": "41C356742230A7BD6ED73D5F5F404F551571086978EF0C12C88EE334F241FEF1"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\new\\actions.ts",
+    "Mtime": "2026-11-18T08:21:27.4443159Z",
+    "Hash": "57CACAC21C1EC27F733A328420B55FA1D0672472AE1E55DC42725F3EF1766429"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\new\\page.tsx",
+    "Mtime": "2026-11-18T08:21:27.4466013Z",
+    "Hash": "7AFC278EE53267B3F0DFAFC8E31C81D2AA3C5C2A8213DF17D55AB3464604C88C"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\[id]\\canvas.tsx",
+    "Mtime": "2026-11-19T11:57:34.4372328Z",
+    "Hash": "FA6851C503DF3A71234A89B1FA3162476CE84560041D796D9C416B665C244D3C"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\[id]\\page.tsx",
+    "Mtime": "2026-11-18T08:59:01.0336197Z",
+    "Hash": "31C3CA0E7CE68CC85429E2D94360566B21C077B87A4985E54B455D16CD5BD616"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\app\\ideas\\[id]\\data\\route.ts",
+    "Mtime": "2026-11-18T13:09:47.5997031Z",
+    "Hash": "4DF3BC5DC1C5AE8BA24A0AEF26859A9A57D3384E19C4D5251BEE309262A685C1"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\lib\\ideas.ts",
+    "Mtime": "2026-11-19T11:55:46.1545100Z",
+    "Hash": "50A534902AE63781AA5F9340827D10D721CA756FA4CC272763B1A20A1E829F51"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\lib\\ai-actions.ts",
+    "Mtime": "2026-11-19T11:54:27.7638235Z",
+    "Hash": "5FAA5366407E77879541E041FB5C15F97CBE18825C67DA7170C4362A2EA0D82D"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\lib\\db\\schema.ts",
+    "Mtime": "2026-11-19T11:49:23.8073098Z",
+    "Hash": "6481E5DA93603B61962E79EB15AAFDF30F1555E04B726F9123687E347644313D"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\scripts\\ideas-repro\\revision-baseline.json",
+    "Mtime": "2026-11-19T11:48:28.6233784Z",
+    "Hash": "8DB5E3B898FEA3C3D1C2E44687836080D0926A2EE37E814523D74D499D35483A"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\scripts\\ideas-repro\\revision-baseline.ps1",
+    "Mtime": "2026-11-19T11:48:19.3996121Z",
+    "Hash": "E15A96B51580BA287E2B824FF64304121B0F8A1D944D107E3B214D09CD9CABC4"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\scripts\\ideas-repro\\revision-ui.ts",
+    "Mtime": "2026-11-19T11:59:44.2785040Z",
+    "Hash": "E0C219D38B186828D570D87E65836C269165978AD0D6FE39402EF05C6770129B"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\scripts\\verify-ideas.ts",
+    "Mtime": "2026-11-19T11:56:49.0327837Z",
+    "Hash": "AAA762E42E035329DA2B70805E5C9199C3BC764D313B418746D0DA35CB4C8ABC"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\scripts\\verify-ai-actions.ts",
+    "Mtime": "2026-11-19T11:56:17.5458866Z",
+    "Hash": "B7A8369253A6EB54378C82CA4683F862EAE82A23BAC2F7B93895515DA9380520"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\scripts\\verify-ai-ui.ts",
+    "Mtime": "2026-11-19T11:59:44.2700024Z",
+    "Hash": "52370D61E7DA767C4F9E24ED3627F215C2D712AE72123996BD0CCDDBC4244BEB"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0017_snapshot.json",
+    "Mtime": "2026-11-19T11:50:53.4992517Z",
+    "Hash": "AD6E7FA4849B58BE780C6CABCD2D2BD670ABF8DF881EEEA2BEEF3F98BD373590"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\0017_ideas_node_style.sql",
+    "Mtime": "2026-11-19T11:50:53.4992517Z",
+    "Hash": "CBBF4E32BFBC5A5C160BCA4B4D209608C0A96FFFA1C0F621AD1EC24F3CE045BE"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\_journal.json",
+    "Mtime": "2026-11-19T11:50:53.4992517Z",
+    "Hash": "D71EF4EDA330B68FBCF807E0C941350F7BF2D3A17811E130244F1B3A69D22E69"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0000_snapshot.json",
+    "Mtime": "2026-10-25T13:54:21.7981920Z",
+    "Hash": "040F74F9F21E771050B3C178046C3B4A9EA5C9105BD96C88311351024C9424F0"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0001_snapshot.json",
+    "Mtime": "2026-10-25T14:01:12.3082885Z",
+    "Hash": "9FC49537A70F7E13749D7733A9076A883C655FBC68E00B1C75DFF2C35A5AFE7D"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0002_snapshot.json",
+    "Mtime": "2026-10-25T15:02:52.8254849Z",
+    "Hash": "C0D8050BA4FC36C3C562EEE47345B3224F35E194278FF591DA1672544D4F1C16"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0003_snapshot.json",
+    "Mtime": "2026-10-25T16:28:21.3074394Z",
+    "Hash": "13C086B57E41EE141512851F3089873E894BAB5B114BD86FCE01769824D75A0F"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0004_snapshot.json",
+    "Mtime": "2026-10-25T16:45:24.4433079Z",
+    "Hash": "2B520933539E37D4A8222CD1EE1BDF52ABEA05C572D6D69566DB294ADB23B53D"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0005_snapshot.json",
+    "Mtime": "2026-10-26T04:56:34.6334326Z",
+    "Hash": "FE437BC340BBF9FEA8612ABFE69DCB87D37F301E3BC9127EAC3E55DC6D08872A"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0006_snapshot.json",
+    "Mtime": "2026-10-26T05:31:02.3473619Z",
+    "Hash": "8BD00B723B4F717BFF6CAD33A4D4EA424F15F5659793EC2B30F11FC7D658FDFC"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0007_snapshot.json",
+    "Mtime": "2026-10-26T06:11:29.5795798Z",
+    "Hash": "C3A40075DE15BFA134924D97D8CF59E718F5D8AD848FA14201DA2D073665224B"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0008_snapshot.json",
+    "Mtime": "2026-10-26T09:21:16.0312258Z",
+    "Hash": "2D42113F9F43963B94A05F276DAA9E9079730B8CFF9F28E89B4EA25384061ECB"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0009_snapshot.json",
+    "Mtime": "2026-10-26T09:45:51.9849496Z",
+    "Hash": "697507BC44E39A4144C303D65DA5792AAC592AB42875329C80DA042BD6236360"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0010_snapshot.json",
+    "Mtime": "2026-10-26T09:58:24.8259347Z",
+    "Hash": "E19182C8CEEEBF18BD2DE7096979408288F05DEC5F10BA5678E19F97D3214993"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0012_snapshot.json",
+    "Mtime": "2026-10-26T15:24:05.2280774Z",
+    "Hash": "A77CDA3989992EF7C93BB9B33F3CCDA24B697E43E627D0EC40951AAB6CF24643"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0013_snapshot.json",
+    "Mtime": "2026-10-26T15:54:33.3962365Z",
+    "Hash": "3DF3EE658E2875F2289E9FC5046B1356BFFD411174FE8900206762EFB23AA3D8"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0015_snapshot.json",
+    "Mtime": "2026-10-28T03:33:55.4964984Z",
+    "Hash": "DCFB6A67D72064EC1F8BA59497FF78C3728C844DA684F62AD697CB7D72A0442A"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0016_snapshot.json",
+    "Mtime": "2026-11-18T08:22:32.3085157Z",
+    "Hash": "59234A770DE01A62CEC97275978F439DFF29F5BA6B33C0908F34D31CEEC8C349"
+  },
+  {
+    "Path": "D:\\my work\\代码\\rongshi-community\\drizzle\\meta\\0017_snapshot.json",
+    "Mtime": "2026-11-19T11:50:53.4992517Z",
+    "Hash": "AD6E7FA4849B58BE780C6CABCD2D2BD670ABF8DF881EEEA2BEEF3F98BD373590"
+  }
+]

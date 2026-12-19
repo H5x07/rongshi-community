@@ -1,0 +1,3 @@
+PASS Chromium: generate returns four; 项目书/介绍书 groups in order; 立项建议 visible; intro expands/collapses
+PASS Chromium: reload restores all four documents, versions and generation times
+PASS Chromium: promote checkbox unchanged; 同时生成介绍书 explanation; all four saved at version 2; exactly two local mock calls

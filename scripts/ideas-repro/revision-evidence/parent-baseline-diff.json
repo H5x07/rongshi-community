@@ -1,0 +1,7 @@
+[
+  "lib/ideas.ts",
+  "scripts/ideas-repro/revision-ui.ts",
+  "scripts/verify-ai-actions.ts",
+  "scripts/verify-ideas.ts",
+  "tsconfig.tsbuildinfo"
+]

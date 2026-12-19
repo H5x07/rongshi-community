@@ -1,0 +1,26 @@
+[
+  {
+    "name": "P0-2 blank drag preview/cancel/atomic save/offline retry",
+    "result": "PASS"
+  },
+  {
+    "name": "P0-3 existing-node connection auto relation Enter/Escape",
+    "result": "PASS"
+  },
+  {
+    "name": "P0-4 handle ±10px hit zone",
+    "result": "PASS"
+  },
+  {
+    "name": "P0-5 focus only changes visual weight",
+    "result": "PASS"
+  },
+  {
+    "name": "P0-1 root anchor, branch isolation, grayscale tree/link",
+    "result": "PASS"
+  },
+  {
+    "name": "P1-1/P1-2 suggestions + per-item cumulative undo (MOCK upstream)",
+    "result": "PASS"
+  }
+]

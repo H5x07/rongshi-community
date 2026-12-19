@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `assignment_slots_module_name` ON `assignment_slots` (`module_id`,`name`);

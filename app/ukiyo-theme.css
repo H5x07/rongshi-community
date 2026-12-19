@@ -1,0 +1,60 @@
+.appearance-entry {margin:20px 0 0;padding:14px 6px;border-top:1px solid var(--line);display:grid;gap:12px}
+.appearance-entry a,.theme-switch,.appearance-setting,.appearance-setting-copy,.appearance-preview-heading,.appearance-status {display:flex;align-items:center;gap:10px}
+.appearance-entry a {font-size:14px;color:inherit;min-height:32px}
+.appearance-entry a:hover {text-decoration:underline}
+.sidebar:has(.appearance-entry) {overflow-y:auto}
+.theme-switch {border:0;background:none;color:inherit;text-align:left;min-height:40px;padding:0;justify-content:space-between;font-size:14px}
+.theme-switch-copy {display:grid;gap:3px}
+.theme-switch-copy small {font-size:13px;color:var(--muted)}
+.theme-switch-compact .theme-switch-copy small {display:none}
+.theme-switch-compact .theme-switch-copy {flex:1}
+.theme-switch-compact strong {font-weight:500}
+.theme-switch-track {width:36px;flex:none;padding:3px;border-radius:20px;background:var(--muted)}
+.theme-switch-track span {display:block;background:white;width:16px;height:16px;border-radius:50%}
+.theme-switch-on {background:var(--seal)}
+.theme-switch-on span {transform:translateX(14px)}
+@media(prefers-reduced-motion:no-preference){.theme-switch-track span {transition:transform .16s ease}}
+.theme-switch:focus-visible,.appearance-entry a:focus-visible {outline:3px solid var(--seal);outline-offset:3px}
+.appearance-page {max-width:980px;margin:auto}
+.appearance-heading {margin:40px 0 24px}
+.appearance-heading h1,.appearance-preview-heading h2 {margin:5px 0;font-family:var(--font-serif)}
+.appearance-setting,.appearance-preview-heading {justify-content:space-between;flex-wrap:wrap;gap:20px}
+.appearance-setting {padding:24px}
+.appearance-setting :is(h2,p),.appearance-preview-copy p {margin:0}
+.appearance-setting-copy p,.appearance-footnote {color:var(--muted);margin-top:8px;line-height:1.6}
+.appearance-setting-icon {display:none}
+.appearance-preview-wrap {margin-top:36px}
+.appearance-preview {margin:16px 0;padding:32px;background:var(--paper-deep);border-block:1px solid var(--line-strong)}
+.appearance-preview h3 {font:600 26px/1.3 var(--font-serif);margin:0 0 8px}
+.appearance-preview-kicker,.appearance-status {color:var(--seal-ink)}
+html[data-theme=ukiyo] {
+ --paper:#f5efdd;--paper-deep:#e4e6d6;--sheet:#fffaf0;--sheet-2:#f8f5e9;
+ --ink:#142f40;--ink-2:#294756;--muted:#465e64;--line:#c5cabb;--line-strong:#849b97;--rule:#173d50;
+ --moss:#1a5260;--moss-dark:#103747;--seal:#b43e26;--seal-ink:#97321f;--seal-wash:#f8dfca;
+ --r-control:3px;--r-sheet:4px;--focus-ring:#b842293d;
+}
+html[data-theme=ukiyo] .sidebar {background:linear-gradient(#102e40,#1c4955 82%,#163948);border-right:4px double #b8c5ac;color:#fff4d8;--muted:#c0d3ca;--ink:#fff5da;--ink-2:#e7ecd9;--line:#55727a;--line-strong:#74928f}
+html[data-theme=ukiyo] .sidebar :is(.nav-item-active,.nav-item:hover) {background:#fff1cf;color:#15394a;border-color:transparent;box-shadow:inset 4px 0 var(--seal)}
+html[data-theme=ukiyo] .sidebar :is(.nav-item-active,.nav-item:hover) svg {color:var(--seal)}
+html[data-theme=ukiyo] .sidebar .avatar {color:#143544;background:#ecd098}
+html[data-theme=ukiyo] .sidebar .theme-switch-track {background:#647b80}
+html[data-theme=ukiyo] .sidebar .theme-switch-on {background:#cd5136}
+html[data-theme=ukiyo] .sidebar :focus-visible {outline:2px solid #efc986;outline-offset:2px}
+html[data-theme=ukiyo] .topbar {background:var(--sheet);border-bottom:1px solid var(--ink)}
+html[data-theme=ukiyo] :is(.page-heading,.appearance-preview,.auth-panel) {position:relative;isolation:isolate;border-block:3px double var(--ink);background:var(--paper);padding:20px 52% 20px 0;min-height:132px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;overflow-wrap:anywhere}
+html[data-theme=ukiyo] :is(.page-heading,.appearance-preview,.auth-panel)::before {content:"";position:absolute;inset:0 0 0 46%;background:linear-gradient(90deg,var(--paper),transparent 30%),url('./rain-bridge.svg') right center/cover no-repeat;z-index:-1;pointer-events:none}
+html[data-theme=ukiyo] .page-heading :is(h1,p) {margin:0}
+html[data-theme=ukiyo] .page-heading h1 {font:700 clamp(26px,2.4vw,36px)/1.25 var(--font-serif);letter-spacing:.04em}
+html[data-theme=ukiyo] .auth-panel {display:block;padding:136px 28px 28px;background:var(--sheet)}
+html[data-theme=ukiyo] .auth-panel::before {inset:0 0 auto;height:110px;background-position:right center;background-image:url('./rain-bridge.svg')}
+html[data-theme=ukiyo] .primary-button {background:#184e5d;border-color:var(--ink);box-shadow:0 2px var(--ink);color:#fff8df}
+html[data-theme=ukiyo] .primary-button:hover {background:#102f40}
+html[data-theme=ukiyo] :is(.section-title,.side-block-head h3,.forum-post h2,.detail-heading h1,.panel h2) {font-family:var(--font-serif);color:var(--ink);letter-spacing:.035em}
+html[data-theme=ukiyo] :is(.ledger,.side-block,.forum-list,.detail-meta,.community-compose) {border-top:3px double var(--ink)}
+html[data-theme=ukiyo] :is(.ledger-row,.forum-post,.improvement-item):hover {background:var(--paper-deep)}
+html[data-theme=ukiyo] :is(.panel,.community-compose,.forum-compose,.improvement-item) {border-color:var(--line-strong);box-shadow:3px 4px 0 var(--paper-deep)}
+html[data-theme=ukiyo] :is(input,textarea,select):focus-visible {outline:2px solid var(--seal);outline-offset:2px}
+@media(max-width:980px){html[data-theme=ukiyo] :is(.page-heading,.appearance-preview){padding:106px 0 14px;min-height:0}html[data-theme=ukiyo] :is(.page-heading,.appearance-preview)::before {inset:0 0 auto;height:92px;background-image:url('./rain-bridge.svg');background-position:76% 50%}}
+@media(max-width:640px){.appearance-setting{padding:16px}.appearance-setting .theme-switch{width:100%}.appearance-preview{padding:16px}.appearance-heading{margin-top:24px}}
+html[data-theme=ukiyo] .sidebar .nav-item:not(.nav-item-active):not(:hover),html[data-theme=ukiyo] .sidebar .nav-item:not(.nav-item-active):not(:hover) svg {color:#ebeedf}
+html[data-theme=ukiyo] {--canvas-bg:#f3ecd5;--canvas-dot:#b9c7bc;--edge-line:#63828a;--node-sheet:var(--sheet)}

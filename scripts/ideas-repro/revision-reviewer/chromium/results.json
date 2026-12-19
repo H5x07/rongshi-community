@@ -1,0 +1,55 @@
+{
+  "results": [
+    "PASS 2/8 single AI assistant section; no kind controls/badges; root label retained",
+    "PASS 5/7 real color/width/font/shape edits save+reload; reset+undo restore style and measured width",
+    "PASS 5/7 failed save retains local style draft; real reload+restore+save succeeds",
+    "PASS 6 SVG arrow markers tree+link; tips outside target; real handle drag+endpoint reconnect+undo",
+    "PASS 3/4 local nonoverlapping ghost batch; unaccepted graph unchanged; accepted exact preview position; first/prev/next/accept/ignore focus; manual pan not stolen",
+    "PASS 4/6 relation suggestions have arrows and clickable badges; real prev/next focus",
+    "PASS 9 complete article saved; missing node retries then explicit error+zero writes; tool article rejects; Markdown escaped",
+    "PASS retained document versions 1→2 and reload history; judge-relations entry; actual project promotion persists and backlink survives reload",
+    "PASS 10 actual 390/360 MiniMap ~90×60; desktop unchanged; no overflow or editor/sidebar overlay",
+    "PASS 1 real SVG 15 equal-time/equal-maturity varying radii: bubble+title bounds disjoint; links+tooltips work; console pageerrors=0"
+  ],
+  "requests": [
+    {
+      "action": "expand",
+      "nodeId": "1",
+      "nodeCount": 4
+    },
+    {
+      "action": "connect",
+      "nodeCount": 5
+    },
+    {
+      "action": "document",
+      "nodeCount": 5
+    },
+    {
+      "action": "document",
+      "nodeCount": 5
+    },
+    {
+      "action": "document",
+      "nodeCount": 5
+    },
+    {
+      "action": "document",
+      "nodeCount": 5
+    },
+    {
+      "action": "document",
+      "nodeCount": 5
+    },
+    {
+      "action": "connect",
+      "nodeCount": 5
+    },
+    {
+      "action": "brainstorm",
+      "nodeId": "1",
+      "nodeCount": 5
+    }
+  ],
+  "errors": []
+}

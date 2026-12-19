@@ -1,0 +1,12 @@
+[
+  "docs/ideas-ai-layout-relations-report.md",
+  "scripts/ideas-repro/layout-relations-correction/baseline.json",
+  "scripts/ideas-repro/layout-relations-correction/browser.png",
+  "scripts/ideas-repro/layout-relations-correction/changed-baseline-files.json",
+  "scripts/ideas-repro/layout-relations-correction/final-hashes.json",
+  "scripts/ideas-repro/layout-relations-correction/new-files.json",
+  "scripts/ideas-repro/layout-relations-correction/phase4-output.txt",
+  "scripts/ideas-repro/layout-relations-correction/suggestions-output.txt",
+  "scripts/ideas-repro/layout-relations-correction/test-output.txt",
+  "scripts/ideas-repro/layout-relations-correction/verify.ts"
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "app/ideas/[id]/canvas.tsx",
+    "sha256": "C50329D890391808A4E720434B52B688F9EADFEC043C620BADF6F1879D582C5F"
+  },
+  {
+    "path": "app/ideas/suggestions.ts",
+    "sha256": "6D234772E376D36A883890EFF9ED1A050F54E497688906084134751FD96D351D"
+  },
+  {
+    "path": "lib/ai-actions.ts",
+    "sha256": "DBC9B9084DFE1BBEA29C33F97C911DF438A0D3B95A9D04F186C1E109BE9789DC"
+  },
+  {
+    "path": "scripts/ideas-repro/phase3-browser.cjs",
+    "sha256": "E47BDAF96553F7407EBBC84A703F925AAD89913C9DA0F93DCC47E2EA5F366B97"
+  },
+  {
+    "path": "scripts/ideas-repro/phase3-suggestions.ts",
+    "sha256": "F85902ABE2F8E337F022BB2D9EB31912509E17BCF30D254478D9069F880AC616"
+  },
+  {
+    "path": "scripts/verify-ai-actions.ts",
+    "sha256": "4F03D10DB0B0C753BEB1A9AA6EEA6CC17AB81F32836D720C4C26D46DF766DEBF"
+  }
+]

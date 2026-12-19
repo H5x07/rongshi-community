@@ -1,0 +1,22 @@
+.panel {
+  margin:auto; width:min(620px,94vw); max-height:90dvh; padding:22px; border-radius:18px;
+  background:#15161f; color:#f8f7fa; border:1px solid #393945; color-scheme:dark;
+  overflow:auto; overflow-wrap:anywhere; font:14px/1.6 system-ui,sans-serif;
+}
+.panel::backdrop {background:#05050bbe}
+.panel fieldset,.panel form,.panel section {display:grid; gap:12px; min-width:0; border:0; padding:0; margin:12px 0}
+.panel section {padding:14px; background:#20212c; border-radius:12px; gap:6px}
+.panel p,.panel small {margin:0;color:#c9c7d4}
+.panel strong,.panel h3 {font-size:16px;margin:0}
+.panel button,.panel a {font:inherit; color:inherit; border:1px solid #40404f; padding:7px 12px; background:#282933; border-radius:9px; cursor:pointer;text-align:center}
+.panel button:hover,.panel a:hover {border-color:#ff7799}
+.panel button[aria-pressed=true],.panel button.primary {color:#1f0912;background:#ff7799;font-weight:650}
+.panel [role=status] {color:#ffb5c6;position:sticky;top:0;background:#15161f}
+.panel label {min-width:0;display:grid;gap:5px}
+.panel input,.panel select,.panel textarea {font:inherit;color:inherit;width:100%;min-width:0;background:#0f1017;border:1px solid #383944;padding:9px;border-radius:8px}
+.row {display:flex; gap:8px; align-items:center; flex-wrap:wrap}
+.row strong {flex:1}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.light {width:min(1050px,94vw)}
+.light img,.light pre {display:block;margin:16px auto;max-width:100%;max-height:64dvh;white-space:pre-wrap;overflow:auto;object-fit:contain}
+@media(max-width:500px){.panel{padding:13px}.panel button,.panel a{padding:7px 8px}}

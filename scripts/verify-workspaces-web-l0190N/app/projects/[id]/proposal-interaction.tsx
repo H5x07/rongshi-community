@@ -1,0 +1,12 @@
+"use client";
+import { useActionState, useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { editOwnProposalAction, proposalCommentAction } from "../actions";
+type Result = { ok?: string; error?: string };
+export default function ProposalInteraction({ projectId, moduleId, proposal, comments, own, enabled }: { projectId: number; moduleId: number; proposal: { id: number; title: string; body: string; status: string }; comments: { id: number; author: string; body: string; createdAt: string }[]; own: boolean; enabled: boolean }) {
+  const [edit, editAction, editing] = useActionState(editOwnProposalAction, {} as Result);
+  const [comment, commentAction, posting] = useActionState(proposalCommentAction, {} as Result);
+  const router = useRouter(); useEffect(() => { if (edit.ok || comment.ok) router.refresh(); }, [edit, comment, router]);
+  const context = <><input type="hidden" name="projectId" value={projectId}/><input type="hidden" name="moduleId" value={moduleId}/><input type="hidden" name="proposalId" value={proposal.id}/></>;
+  return <div className="task-interactions notebook-thread">{comments.map((item) => <div className="notebook-thread-item" key={item.id}><div className="notebook-thread-meta"><strong>{item.author}</strong><time className="notebook-timestamp" dateTime={item.createdAt}>{new Date(item.createdAt).toLocaleString("zh-CN")}</time></div><p>{item.body}</p></div>)}{enabled && <form className="runtime-form" action={commentAction}>{context}<label>成员讨论 / 管理者处理说明<textarea name="body" required maxLength={5000} rows={2}/></label><button className="secondary-button" disabled={posting}>发布讨论</button><p role="status" className={`runtime-feedback ${comment.error ? "runtime-feedback-error" : "runtime-feedback-ok"}`}>{comment.error || comment.ok}</p></form>}{own && enabled && proposal.status === "open" && <details className="notebook-disclosure"><summary>编辑或撤回我的提案</summary><form className="runtime-form" action={editAction}>{context}<input name="title" defaultValue={proposal.title} required maxLength={160}/><textarea name="body" defaultValue={proposal.body} required maxLength={5000} rows={3}/><div className="notebook-row-actions"><button className="secondary-button" disabled={editing}>保存修改</button><button className="secondary-button" name="withdraw" value="true" disabled={editing}>撤回提案</button></div><p role="status" className={`runtime-feedback ${edit.error ? "runtime-feedback-error" : "runtime-feedback-ok"}`}>{edit.error || edit.ok}</p></form></details>}</div>;
+}

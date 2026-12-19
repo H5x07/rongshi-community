@@ -1,0 +1,4868 @@
+{
+  "result": "PASS",
+  "snapshots": [
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 0,
+          "y": 0,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 0",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 0,
+          "y": 0,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 0",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 0",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 100,
+          "y": 100,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "pointercancel without stop",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "blur without stop",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "before drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 160,
+          "y": 136,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "held drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": true,
+      "rendered": 3
+    },
+    {
+      "label": "released drag 1",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "unsaved drag",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-1",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "-2",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "restored draft",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "3",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "4",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    },
+    {
+      "label": "saved",
+      "nodes": [
+        {
+          "id": "2",
+          "kind": "root",
+          "body": "Extra drag assertions",
+          "x": 30.000000000000004,
+          "y": 18,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "3",
+          "kind": "idea",
+          "body": "second drag node",
+          "x": 190,
+          "y": 154,
+          "collapsed": false,
+          "aiGenerated": false
+        },
+        {
+          "id": "4",
+          "kind": "idea",
+          "body": "third drag node",
+          "x": 130,
+          "y": 118,
+          "collapsed": false,
+          "aiGenerated": false
+        }
+      ],
+      "dragStart": false,
+      "rendered": 3
+    }
+  ],
+  "errors": []
+}
