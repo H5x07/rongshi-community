@@ -617,13 +617,7 @@ export default function IdeaCanvas({ idea: initialIdea, initial, readOnly: permi
       {aiStatus && <p className="idea-ai-status" role="status">{aiStatus}</p>}
       {aiUndo && <div className="idea-ai-bar"><button className="text-button" onClick={() => { finishDrag(); publish(clone(aiUndo)); setAiUndo(null); }}>撤销这次 AI 操作</button></div>}
       {preview && <div className="idea-ai-bar" data-ai-layout><strong>预览{preview.scope === "branch" ? "当前分支" : "全图"}布局 · {preview.positions.length} 个节点</strong><button className="text-button" onClick={() => finishPreview(true)}>应用</button><button className="text-button" onClick={() => finishPreview(false)}>取消</button><button className="secondary-button" onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); setComparing(true); }} onPointerUp={() => setComparing(false)} onPointerCancel={() => setComparing(false)} onLostPointerCapture={() => setComparing(false)} onBlur={() => setComparing(false)} onKeyDown={(e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); setComparing(true); } }} onKeyUp={() => setComparing(false)}>按住对比</button></div>}
-      <div className={`idea-canvas-layout ${assistant ? "" : "idea-canvas-wide"}`}><div className={`idea-preview-workspace ${suggestions.length && !suggestionsCollapsed ? "has-suggestions" : ""}`}><div className="idea-canvas"><ReactFlow<CanvasFlowNode, Edge> nodes={nodes} edges={edges} nodeTypes={nodeTypes} edgeTypes={edgeTypes} onInit={(instance) => {
-        flow.current = instance;
-        // Fit a small mind map on first open only. Never reset a manual pan or zoom on resize.
-        if (document.documentElement.dataset.theme === "ukiyo" && window.matchMedia("(max-width: 680px)").matches) {
-          void instance.fitView({ padding: "12px", minZoom: 0.42, maxZoom: 1, duration: 0 });
-        }
-      }} fitView fitViewOptions={{ maxZoom: 1, minZoom: 0.72 }} minZoom={minZoom} maxZoom={maxZoom} nodesDraggable={!readOnly && !preview} nodesConnectable={!readOnly} elementsSelectable deleteKeyCode={null} selectionOnDrag onNodesChange={(changes) => {
+      <div className={`idea-canvas-layout ${assistant ? "" : "idea-canvas-wide"}`}><div className={`idea-preview-workspace ${suggestions.length && !suggestionsCollapsed ? "has-suggestions" : ""}`}><div className="idea-canvas"><ReactFlow<CanvasFlowNode, Edge> nodes={nodes} edges={edges} nodeTypes={nodeTypes} edgeTypes={edgeTypes} onInit={(instance) => { flow.current = instance; }} fitView fitViewOptions={{ maxZoom: 1, minZoom: 0.72 }} minZoom={minZoom} maxZoom={maxZoom} nodesDraggable={!readOnly && !preview} nodesConnectable={!readOnly} elementsSelectable deleteKeyCode={null} selectionOnDrag onNodesChange={(changes) => {
         const dimensions = changes.getByType("dimensions");
         if (dimensions.length) setMeasurements((previous) => {
           let next = previous;
