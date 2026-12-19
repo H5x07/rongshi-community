@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { dashboard, pickPreviewAsset, type Room } from "../../../../lib/workspaces/workbench";
+import { createThumbLoader } from "../../../../lib/workspaces/preview-thumbs";
+import { dashboard, type Room } from "../../../../lib/workspaces/workbench";
 import Panel, { type Tab } from "./panel";
 import styles from "./panel.module.css";
 import s from "../../board.module.css";
 
-async function makeThumb(src: string): Promise<string> {
-  const response = await fetch(src);
+async function makeThumb(src: string, signal: AbortSignal): Promise<string> {
+  const response = await fetch(src, { signal });
   if (!response.ok) throw Error();
   const blob = await response.blob();
   const bitmap = await createImageBitmap(blob);
@@ -39,42 +40,36 @@ export default function Preview({ html, initial, initialThumbs = {}, owner, acti
   const [error, report] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
   const pending = useRef(false);
-  const fetching = useRef(new Set<string>());
   const roomRef = useRef(room);
   roomRef.current = room;
   const thumbsRef = useRef(thumbs);
-  thumbsRef.current = thumbs;
+  const loaderRef = useRef<ReturnType<typeof createThumbLoader> | null>(null);
+  if (!loaderRef.current) {
+    loaderRef.current = createThumbLoader({
+      fetchThumb: makeThumb,
+      getRoom: () => roomRef.current,
+      getThumbs: () => thumbsRef.current,
+      onLoaded: (hash, dataUrl, nextThumbs) => {
+        thumbsRef.current = nextThumbs;
+        setThumbs(prev => (prev[hash] ? prev : { ...prev, [hash]: dataUrl }));
+        frame.current?.contentWindow?.postMessage({ dashboard: dashboard(roomRef.current, nextThumbs) }, "*");
+      },
+    });
+  }
   const editor = `/workspaces?workspace=${room.id}${selected ? `&playlist=${selected}` : ""}`;
   useEffect(() => { if (creating) dialog.current?.showModal(); }, [creating]);
-  function sync(next: Room, focus: number, nextThumbs = thumbs) {
+  function sync(next: Room, focus: number, nextThumbs = thumbsRef.current) {
+    roomRef.current = next; thumbsRef.current = nextThumbs;
     setRoom(next); select(focus);
     frame.current?.contentWindow?.postMessage({ dashboard: dashboard(next, nextThumbs), focus }, "*");
   }
   useEffect(() => {
-    const missing = room.playlists.flatMap(playlist => {
-      const asset = pickPreviewAsset(playlist.assets);
-      if (!asset || thumbs[asset.hash] || fetching.current.has(asset.hash)) return [];
-      return [{ playlist, asset }];
-    });
-    if (!missing.length) return;
-    let activeRun = true;
-    for (const { playlist, asset } of missing) {
-      fetching.current.add(asset.hash);
-      const src = "/api/workspaces/files?" + new URLSearchParams({
-        workspaceId: String(playlist.workspaceId), playlistId: String(playlist.id),
-        version: String(playlist.version), hash: playlist.hash, fileId: asset.id, preview: "1",
-      });
-      makeThumb(src).then(dataUrl => {
-        if (!activeRun) return;
-        const nextThumbs = { ...thumbsRef.current, [asset.hash]: dataUrl };
-        thumbsRef.current = nextThumbs;
-        setThumbs(nextThumbs);
-        frame.current?.contentWindow?.postMessage({ dashboard: dashboard(roomRef.current, nextThumbs) }, "*");
-      }).catch(() => {
-        // Ignore transient failures; the user can still open the full image in the modal.
-      }).finally(() => { fetching.current.delete(asset.hash); });
-    }
-    return () => { activeRun = false; };
+    const loader = loaderRef.current!;
+    loader.mount();
+    return () => loader.dispose();
+  }, []);
+  useEffect(() => {
+    loaderRef.current?.sync(room, thumbsRef.current);
   }, [room, thumbs]);
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
