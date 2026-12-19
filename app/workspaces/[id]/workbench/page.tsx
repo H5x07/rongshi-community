@@ -4,6 +4,7 @@ import { cookies } from "next/headers";
 import { notFound, redirect } from "next/navigation";
 import { SESSION_COOKIE } from "../../../../lib/auth";
 import { runWorkspace, WorkspaceError } from "../../../../lib/workspaces";
+import { loadPreviewThumbs } from "../../../../lib/workspaces/previews";
 import { workbenchDocument } from "../../../../lib/workspaces/workbench";
 import Preview from "./preview";
 
@@ -24,5 +25,6 @@ export default async function Workbench({ params, searchParams }: { params: Prom
   const template = await readFile(join(process.cwd(), "lib/workspaces/workbench.html"), "utf8");
   const selected = Number((await searchParams).playlist);
   const active = room.playlists.find(p => p.id === selected)?.id ?? room.playlists[0]?.id;
-  return <Preview active={active} html={workbenchDocument(template, room, active)} initial={room} owner={owner} />;
+  const thumbs = await loadPreviewThumbs(room);
+  return <Preview active={active} html={workbenchDocument(template, room, active, thumbs)} initial={room} initialThumbs={thumbs} owner={owner} />;
 }
